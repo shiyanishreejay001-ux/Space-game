@@ -34,3 +34,7 @@ MonoBehaviour:
   borderWidth: 2
   padding: 16
   spacing: 10
+  panelSprite: {fileID: 21300000, guid: ec24a02575f50df40ba42fdd58fe610d, type: 3}
+  buttonSprite: {fileID: 21300000, guid: f4036f59860fee9418c6c5ffd89fceb8, type: 3}
+  progressBackSprite: {fileID: 21300000, guid: 4057c780dad5c5a469c663bad0b81e49, type: 3}
+  progressFillSprite: {fileID: 21300000, guid: 3fc8a99a47f90164d922b90a04e725a6, type: 3}

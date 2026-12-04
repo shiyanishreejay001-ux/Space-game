@@ -48,10 +48,17 @@ namespace SpaceAcademyV2
         public RectTransform certPanel;
         public TMP_Text certText;
         public Button certClose;
+        public Button certMenu;
+        public Button certOpen;
+        [Header("Result popup NEXT button art")]
+        public Sprite nextSprite, graduateSprite;
+        public Vector2 nextSize = new Vector2(200f, 67f), graduateSize = new Vector2(215f, 74f);
+        [HideInInspector] public bool graduateNext;   // set by the challenge before ShowResult on the graduating mission   // header button, visible after graduating   // leaves the Academy (main menu)
 
         int mode = -1;
         Action nextAction, retryAction;
         string reviewText;
+        float[] rowBase;
 
         public int Mode { get { return mode; } }
 
@@ -73,6 +80,8 @@ namespace SpaceAcademyV2
             if (popupNext != null) popupNext.onClick.AddListener(() => { var a = nextAction; HidePopup(); if (a != null) a(); });
             if (popupRetry != null) popupRetry.onClick.AddListener(() => { var a = retryAction; HidePopup(); if (a != null) a(); });
             if (certClose != null) certClose.onClick.AddListener(HideCertificate);
+            if (certOpen != null) certOpen.onClick.AddListener(() => { Sfx.Play(Snd.Tab); ShowCertificate(false); });
+            if (certMenu != null) certMenu.onClick.AddListener(() => { Time.timeScale = 1f; UnityEngine.SceneManagement.SceneManager.LoadScene("main menu"); });
             if (popupReview != null) popupReview.onClick.AddListener(ShowReview);
             if (reviewClose != null) reviewClose.onClick.AddListener(HideReview);
             HideInstant(popupGroup); HideInstant(certGroup); HideInstant(reviewGroup);
@@ -91,6 +100,7 @@ namespace SpaceAcademyV2
         {
             if (xpText != null) xpText.text = "XP " + Progress.XP;
             if (rankText != null) rankText.text = Progress.Rank;
+            if (certOpen != null) certOpen.gameObject.SetActive(Progress.Graduated);
             if (starText != null) starText.text = Progress.TotalStars + "/" + (Progress.Levels * 3);
         }
 
@@ -141,6 +151,8 @@ namespace SpaceAcademyV2
             nextAction = onNext; retryAction = onRetry;
             reviewText = review;
             if (popupReview != null) popupReview.gameObject.SetActive(!string.IsNullOrEmpty(review));
+            // centre the button row when there is no Review button
+            { float dx = string.IsNullOrEmpty(review) ? -142f : 0f; var r1 = (RectTransform)popupRetry.transform; var r2 = (RectTransform)popupNext.transform; if (rowBase == null) rowBase = new[] { r1.anchoredPosition.x, r2.anchoredPosition.x }; r1.anchoredPosition = new Vector2(rowBase[0] + dx, r1.anchoredPosition.y); r2.anchoredPosition = new Vector2(rowBase[1] + dx, r2.anchoredPosition.y); }
             popupTitle.text = title;
             popupTitle.color = correct ? new Color(0.3f, 0.95f, 0.5f) : new Color(1f, 0.35f, 0.35f);
             popupBody.text = body;
@@ -153,6 +165,12 @@ namespace SpaceAcademyV2
                 popupStars[i].transform.localScale = Vector3.zero;
             }
             popupNext.gameObject.SetActive(showNext);
+            if (nextSprite != null && graduateSprite != null)
+            {
+                popupNext.image.sprite = graduateNext ? graduateSprite : nextSprite;
+                ((RectTransform)popupNext.transform).sizeDelta = graduateNext ? graduateSize : nextSize;
+            }
+            graduateNext = false;
             popupGroup.gameObject.SetActive(true);
             popupGroup.interactable = true; popupGroup.blocksRaycasts = true;
             StartCoroutine(Fx.Fade(popupGroup, 1f, 0.2f));
@@ -213,17 +231,21 @@ namespace SpaceAcademyV2
             reviewGroup.gameObject.SetActive(false);
         }
 
-        public void ShowCertificate()
+        public void ShowCertificate() { ShowCertificate(false); }
+
+        // graduating = true the first time every mission is done: saves the flag and celebrates.
+        public void ShowCertificate(bool graduating)
         {
             if (certGroup == null) return;
-            certText.text = Progress.Rank + "  ·  " + Progress.XP + " XP  ·  " + Progress.TotalStars + " STARS";
+            if (graduating) Progress.Graduated = true;
+            certText.text = Progress.Rank + "  ·  " + Progress.XP + " XP  ·  " + Progress.TotalStars + "/" + (Progress.Levels * 3) + " STARS";
             certGroup.gameObject.SetActive(true);
             certGroup.interactable = true; certGroup.blocksRaycasts = true;
             StartCoroutine(Fx.Fade(certGroup, 1f, 0.3f));
             StartCoroutine(Fx.Pop(certPanel, 0.6f, 0.5f));
             Sfx.Play(Snd.Fanfare);
             if (fxLayer != null) StartCoroutine(Fx.Burst(fxLayer, new Vector2(960f, -540f), 90, true));
-            if (mentor != null) mentor.Cheer("Incredible! You completed every mission, Commander!");
+            if (mentor != null) mentor.Cheer(graduating ? "You graduated from Space Academy, Commander! Head back to the menu to start your real missions." : "Your Space Academy certificate, well earned!");
         }
 
         public void HideCertificate()

@@ -1,0 +1,945 @@
+fileFormatVersion: 2
+guid: 4d759e883ec8c104a97ecef2c28969f7
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Space Game Mission UI Kit_0
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 804
+        width: 217
+        height: 217
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 993875f897f593046b8e89f77759b754
+      internalID: 1066336517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Game Mission UI Kit_1
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 808
+        width: 202
+        height: 214
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b82c8fcaebb56d2489315f6351bb85e5
+      internalID: -1051493964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Game Mission UI Kit_2
+      rect:
+        serializedVersion: 2
+        x: 437
+        y: 807
+        width: 215
+        height: 215
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b4f1c4d7416ef4042b0235cd761e30d2
+      internalID: -22347986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Game Mission UI Kit_3
+      rect:
+        serializedVersion: 2
+        x: 653
+        y: 840
+        width: 117
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 48fed801bef080a4daab6ff282d65099
+      internalID: -1101442098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Game Mission UI Kit_4
+      rect:
+        serializedVersion: 2
+        x: 769
+        y: 839
+        width: 127
+        height: 153
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 400b7accd0156bd4980e70bdbeaef1e9
+      internalID: 1357508119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Game Mission UI Kit_5
+      rect:
+        serializedVersion: 2
+        x: 895
+        y: 827
+        width: 117
+        height: 167
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dcde5f06184e106408b115239cd1bd17
+      internalID: -2046596127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Game Mission UI Kit_6
+      rect:
+        serializedVersion: 2
+        x: 1019
+        y: 810
+        width: 161
+        height: 207
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 28f2bba7db38d1040a0c9ef54992ed60
+      internalID: -471068917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Game Mission UI Kit_7
+      rect:
+        serializedVersion: 2
+        x: 1182
+        y: 817
+        width: 163
+        height: 198
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cac947e5a6286a149a5633ee43eeded1
+      internalID: -247688001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Game Mission UI Kit_8
+      rect:
+        serializedVersion: 2
+        x: 1345
+        y: 814
+        width: 168
+        height: 204
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 53c3b510002860e409c3ef34a43d5f36
+      internalID: -353621181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Game Mission UI Kit_9
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 481
+        width: 583
+        height: 324
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0bd1f8d93f02f014e81b1c26ff497a83
+      internalID: 1953878890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Game Mission UI Kit_10
+      rect:
+        serializedVersion: 2
+        x: 607
+        y: 630
+        width: 228
+        height: 160
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8c08b970329ce0b49a9483bf00f136ab
+      internalID: -871729810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Game Mission UI Kit_11
+      rect:
+        serializedVersion: 2
+        x: 842
+        y: 626
+        width: 228
+        height: 165
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3485aba7b4722eb4f9ce1bfb7ea0fc67
+      internalID: 640558752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Game Mission UI Kit_12
+      rect:
+        serializedVersion: 2
+        x: 1071
+        y: 626
+        width: 221
+        height: 170
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 49e1ac2533f97ed4584cb0851deecacf
+      internalID: -1449092825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Game Mission UI Kit_13
+      rect:
+        serializedVersion: 2
+        x: 1300
+        y: 627
+        width: 227
+        height: 165
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1db2271e3433767488c23bbf913b323f
+      internalID: -1940462865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Game Mission UI Kit_14
+      rect:
+        serializedVersion: 2
+        x: 609
+        y: 489
+        width: 212
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 414698c992d53374fafe8fb3a6f7926c
+      internalID: 124730692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Game Mission UI Kit_15
+      rect:
+        serializedVersion: 2
+        x: 841
+        y: 485
+        width: 199
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3861433bdaf42c844856feff79788a22
+      internalID: 1125153625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Game Mission UI Kit_16
+      rect:
+        serializedVersion: 2
+        x: 1063
+        y: 487
+        width: 202
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 531931b908739f64cacca10ceb1410d7
+      internalID: -309898333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Game Mission UI Kit_17
+      rect:
+        serializedVersion: 2
+        x: 1288
+        y: 491
+        width: 202
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a7c35ee1c46e3be4ca80301148849cb9
+      internalID: -825931834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Game Mission UI Kit_18
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 257
+        width: 679
+        height: 226
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 938192fbf2bf70144bcfa95b2abb139d
+      internalID: 1986303068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Game Mission UI Kit_19
+      rect:
+        serializedVersion: 2
+        x: 781
+        y: 257
+        width: 690
+        height: 209
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 76ba51921c97922458076395dad3ba95
+      internalID: 1332317798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Game Mission UI Kit_20
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 175
+        width: 186
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 315a46516db36624eb3328aa741b673c
+      internalID: 1239999280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Game Mission UI Kit_21
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 174
+        width: 179
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: abae88ae5b2e0b24bb50c4ff7ac99d65
+      internalID: -541814265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Game Mission UI Kit_22
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 175
+        width: 175
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4096a2530afad814eb366ed74489797f
+      internalID: -19045450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Game Mission UI Kit_23
+      rect:
+        serializedVersion: 2
+        x: 571
+        y: 174
+        width: 178
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 261770a5d00bf22489c003327e8e9d21
+      internalID: -1162240496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Game Mission UI Kit_24
+      rect:
+        serializedVersion: 2
+        x: 762
+        y: 175
+        width: 200
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8e610013646745040a4b5d2b6a794ab7
+      internalID: -896773064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Game Mission UI Kit_25
+      rect:
+        serializedVersion: 2
+        x: 965
+        y: 177
+        width: 181
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 634409726043aff42b31f83c0bab7173
+      internalID: -300081326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Game Mission UI Kit_26
+      rect:
+        serializedVersion: 2
+        x: 1149
+        y: 177
+        width: 180
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bf247bd55febb72488908ebf7a40b3f3
+      internalID: 1289722085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Game Mission UI Kit_27
+      rect:
+        serializedVersion: 2
+        x: 1333
+        y: 178
+        width: 184
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: abdd3ed6bd6441b41a4efdbd5b47fbae
+      internalID: -1219525487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Game Mission UI Kit_28
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 53
+        width: 205
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eab604a1932bc814d97aab460eb5d8e4
+      internalID: 1440889030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Game Mission UI Kit_29
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 53
+        width: 181
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1208be0de56c7fa4095263b1be695b8a
+      internalID: -1597172624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Game Mission UI Kit_30
+      rect:
+        serializedVersion: 2
+        x: 397
+        y: 54
+        width: 177
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3c66130c914b1d543bca6b086a8922cd
+      internalID: -1260757513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Game Mission UI Kit_31
+      rect:
+        serializedVersion: 2
+        x: 574
+        y: 52
+        width: 182
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e49006e76a954c544b612e6a6ce05625
+      internalID: -648760686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Game Mission UI Kit_32
+      rect:
+        serializedVersion: 2
+        x: 765
+        y: 53
+        width: 196
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5a145fecbde7c624fbbe78982fd6dd80
+      internalID: -1438829925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Game Mission UI Kit_33
+      rect:
+        serializedVersion: 2
+        x: 963
+        y: 53
+        width: 185
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2daaafab92f4b43459f5999ecb315c88
+      internalID: -1946704970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Game Mission UI Kit_34
+      rect:
+        serializedVersion: 2
+        x: 1149
+        y: 54
+        width: 185
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 100575ee0a3bb864685b68c54e38fbcb
+      internalID: -238469273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Game Mission UI Kit_35
+      rect:
+        serializedVersion: 2
+        x: 1336
+        y: 53
+        width: 186
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: febe00b643be7c24f9defee62ca93f29
+      internalID: 384941798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 01a60ef8b7af760448dd2996e6b2efdf
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Space Game Mission UI Kit_0: 1066336517
+      Space Game Mission UI Kit_1: -1051493964
+      Space Game Mission UI Kit_10: -871729810
+      Space Game Mission UI Kit_11: 640558752
+      Space Game Mission UI Kit_12: -1449092825
+      Space Game Mission UI Kit_13: -1940462865
+      Space Game Mission UI Kit_14: 124730692
+      Space Game Mission UI Kit_15: 1125153625
+      Space Game Mission UI Kit_16: -309898333
+      Space Game Mission UI Kit_17: -825931834
+      Space Game Mission UI Kit_18: 1986303068
+      Space Game Mission UI Kit_19: 1332317798
+      Space Game Mission UI Kit_2: -22347986
+      Space Game Mission UI Kit_20: 1239999280
+      Space Game Mission UI Kit_21: -541814265
+      Space Game Mission UI Kit_22: -19045450
+      Space Game Mission UI Kit_23: -1162240496
+      Space Game Mission UI Kit_24: -896773064
+      Space Game Mission UI Kit_25: -300081326
+      Space Game Mission UI Kit_26: 1289722085
+      Space Game Mission UI Kit_27: -1219525487
+      Space Game Mission UI Kit_28: 1440889030
+      Space Game Mission UI Kit_29: -1597172624
+      Space Game Mission UI Kit_3: -1101442098
+      Space Game Mission UI Kit_30: -1260757513
+      Space Game Mission UI Kit_31: -648760686
+      Space Game Mission UI Kit_32: -1438829925
+      Space Game Mission UI Kit_33: -1946704970
+      Space Game Mission UI Kit_34: -238469273
+      Space Game Mission UI Kit_35: 384941798
+      Space Game Mission UI Kit_4: 1357508119
+      Space Game Mission UI Kit_5: -2046596127
+      Space Game Mission UI Kit_6: -471068917
+      Space Game Mission UI Kit_7: -247688001
+      Space Game Mission UI Kit_8: -353621181
+      Space Game Mission UI Kit_9: 1953878890
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

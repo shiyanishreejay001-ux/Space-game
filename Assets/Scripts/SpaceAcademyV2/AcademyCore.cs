@@ -255,6 +255,8 @@ namespace SpaceAcademyV2
             get { int s = 0; for (int i = 0; i < Levels; i++) s += GetStars(i); return s; }
         }
 
+        public static bool Graduated { get { return PlayerPrefs.GetInt("SAV2_graduated", 0) == 1; } set { PlayerPrefs.SetInt("SAV2_graduated", value ? 1 : 0); PlayerPrefs.Save(); } }
+
         public static bool AllDone
         {
             get { for (int i = 0; i < Levels; i++) if (GetStars(i) <= 0) return false; return true; }
@@ -320,7 +322,7 @@ namespace SpaceAcademyV2
         public static void ResetAll()
         {
             for (int i = 0; i < Levels; i++) PlayerPrefs.DeleteKey("SAV2_stars_" + i);
-            PlayerPrefs.DeleteKey("SAV2_xp");
+            PlayerPrefs.DeleteKey("SAV2_xp"); PlayerPrefs.DeleteKey("SAV2_graduated");
             PlayerPrefs.DeleteKey("SAV2_once_firstlift");
             PlayerPrefs.DeleteKey("SAV2_skin"); PlayerPrefs.DeleteKey("SAV2_rankseen");
             for (int i = 0; i < 8; i++) PlayerPrefs.DeleteKey("SAV2_skinU_" + i);
@@ -430,89 +432,7 @@ namespace SpaceAcademyV2
         }
     }
 
-    // ---------------------------------------------------------------------
-    // Hover / press scale + click sound for any Selectable
-    // ---------------------------------------------------------------------
-    public class ButtonFx : MonoBehaviour, IPointerEnterHandler, IPointerExitHandler, IPointerDownHandler, IPointerUpHandler, IPointerClickHandler
-    {
-        public float hoverScale = 1.06f;
-        public float pressScale = 0.94f;
-        public bool silent;
-        Vector3 baseScale = Vector3.one;
-        bool hover, down;
-        Selectable sel;
 
-        void Awake() { baseScale = transform.localScale; sel = GetComponent<Selectable>(); }
-        void OnDisable() { hover = down = false; transform.localScale = baseScale; }
-
-        bool Active { get { return sel == null || sel.interactable; } }
-
-        void Update()
-        {
-            float k = 1f;
-            if (Active) k = down ? pressScale : (hover ? hoverScale : 1f);
-            transform.localScale = Vector3.Lerp(transform.localScale, baseScale * k, 1f - Mathf.Exp(-20f * Time.unscaledDeltaTime));
-        }
-
-        public void OnPointerEnter(PointerEventData e) { hover = true; if (Active && !silent) Sfx.Play(Snd.Hover); }
-        public void OnPointerExit(PointerEventData e) { hover = false; down = false; }
-        public void OnPointerDown(PointerEventData e) { down = true; }
-        public void OnPointerUp(PointerEventData e) { down = false; }
-        public void OnPointerClick(PointerEventData e) { if (Active && !silent) Sfx.Play(Snd.Click); }
-    }
-
-    // ---------------------------------------------------------------------
-    // Twinkling / drifting background stars
-    // ---------------------------------------------------------------------
-    public class StarField : MonoBehaviour
-    {
-        public int count = 80;
-        public Vector2 area = new Vector2(1920, 1080);
-        RectTransform[] stars;
-        Image[] imgs;
-        float[] speed, phase, baseAlpha;
-
-        void Start()
-        {
-            stars = new RectTransform[count];
-            imgs = new Image[count];
-            speed = new float[count]; phase = new float[count]; baseAlpha = new float[count];
-            for (int i = 0; i < count; i++)
-            {
-                var go = new GameObject("star", typeof(RectTransform), typeof(Image));
-                go.transform.SetParent(transform, false);
-                var rt = (RectTransform)go.transform;
-                rt.anchorMin = rt.anchorMax = new Vector2(0, 0);
-                rt.pivot = new Vector2(0.5f, 0.5f);
-                float s = UnityEngine.Random.Range(2f, 6f);
-                rt.sizeDelta = new Vector2(s, s);
-                rt.anchoredPosition = new Vector2(UnityEngine.Random.Range(0f, area.x), UnityEngine.Random.Range(0f, area.y));
-                var im = go.GetComponent<Image>();
-                im.sprite = Art.Circle; im.raycastTarget = false;
-                imgs[i] = im; stars[i] = rt;
-                speed[i] = s * 2.5f;
-                phase[i] = UnityEngine.Random.Range(0f, 6.28f);
-                baseAlpha[i] = UnityEngine.Random.Range(0.35f, 0.95f);
-                im.color = new Color(0.85f, 0.95f, 1f, baseAlpha[i]);
-            }
-        }
-
-        void Update()
-        {
-            if (stars == null) return;
-            float dt = Time.unscaledDeltaTime;
-            for (int i = 0; i < count; i++)
-            {
-                var p = stars[i].anchoredPosition;
-                p.x -= speed[i] * dt;
-                if (p.x < -10f) { p.x = area.x + 10f; p.y = UnityEngine.Random.Range(0f, area.y); }
-                stars[i].anchoredPosition = p;
-                var c = imgs[i].color;
-                c.a = baseAlpha[i] * (0.55f + 0.45f * Mathf.Sin(Time.unscaledTime * 2f + phase[i]));
-                imgs[i].color = c;
-            }
-        }
-    }
 
     // ---------------------------------------------------------------------
     // Challenge data

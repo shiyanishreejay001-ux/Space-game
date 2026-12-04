@@ -177,7 +177,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -1920618541, guid: 8a4894ec73c1c124aaa403fc2db567ec, type: 3}
+  m_Sprite: {fileID: -1920618541, guid: 19e2faf63c72946479de2ba67adf641c, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -498,19 +498,19 @@ MonoBehaviour:
   marker: {fileID: 1733971753}
   padPoint: {fileID: 677233004}
   flameSmall:
-  - {fileID: -313293716, guid: d8578cdec8d50984da9d64025d7b55c4, type: 3}
-  - {fileID: -751861471, guid: d8578cdec8d50984da9d64025d7b55c4, type: 3}
-  - {fileID: -204548685, guid: d8578cdec8d50984da9d64025d7b55c4, type: 3}
-  - {fileID: -1002253246, guid: d8578cdec8d50984da9d64025d7b55c4, type: 3}
-  - {fileID: 228768129, guid: d8578cdec8d50984da9d64025d7b55c4, type: 3}
-  - {fileID: 1819884981, guid: d8578cdec8d50984da9d64025d7b55c4, type: 3}
+  - {fileID: -313293716, guid: 28f999073f0376b47b2e5fabf476a5ce, type: 3}
+  - {fileID: -751861471, guid: 28f999073f0376b47b2e5fabf476a5ce, type: 3}
+  - {fileID: -204548685, guid: 28f999073f0376b47b2e5fabf476a5ce, type: 3}
+  - {fileID: -1002253246, guid: 28f999073f0376b47b2e5fabf476a5ce, type: 3}
+  - {fileID: 228768129, guid: 28f999073f0376b47b2e5fabf476a5ce, type: 3}
+  - {fileID: 1819884981, guid: 28f999073f0376b47b2e5fabf476a5ce, type: 3}
   flameBig:
-  - {fileID: 724774383, guid: d8578cdec8d50984da9d64025d7b55c4, type: 3}
-  - {fileID: -695692160, guid: d8578cdec8d50984da9d64025d7b55c4, type: 3}
-  - {fileID: 1976253830, guid: d8578cdec8d50984da9d64025d7b55c4, type: 3}
-  - {fileID: 1302386223, guid: d8578cdec8d50984da9d64025d7b55c4, type: 3}
-  - {fileID: -406339771, guid: d8578cdec8d50984da9d64025d7b55c4, type: 3}
-  - {fileID: -71083603, guid: d8578cdec8d50984da9d64025d7b55c4, type: 3}
+  - {fileID: 724774383, guid: 28f999073f0376b47b2e5fabf476a5ce, type: 3}
+  - {fileID: -695692160, guid: 28f999073f0376b47b2e5fabf476a5ce, type: 3}
+  - {fileID: 1976253830, guid: 28f999073f0376b47b2e5fabf476a5ce, type: 3}
+  - {fileID: 1302386223, guid: 28f999073f0376b47b2e5fabf476a5ce, type: 3}
+  - {fileID: -406339771, guid: 28f999073f0376b47b2e5fabf476a5ce, type: 3}
+  - {fileID: -71083603, guid: 28f999073f0376b47b2e5fabf476a5ce, type: 3}
   altText: {fileID: 1304639472}
   speedText: {fileID: 1314030299}
   accText: {fileID: 1805280963}
@@ -1253,7 +1253,7 @@ RectTransform:
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
   m_AnchoredPosition: {x: 375, y: -466}
-  m_SizeDelta: {x: 170, y: 64}
+  m_SizeDelta: {x: 200, y: 52}
   m_Pivot: {x: 0, y: 1}
 --- !u!114 &100129162
 MonoBehaviour:
@@ -1264,7 +1264,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 100129160}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 1661318463}
+  m_Script: {fileID: 11500000, guid: 72e0ad7db0050a241bb5807f247b4006, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SpaceAcademyV2.ButtonFx
   hoverScale: 1.06
@@ -1289,20 +1289,20 @@ MonoBehaviour:
     m_SelectOnDown: {fileID: 0}
     m_SelectOnLeft: {fileID: 0}
     m_SelectOnRight: {fileID: 0}
-  m_Transition: 2
+  m_Transition: 1
   m_Colors:
     m_NormalColor: {r: 1, g: 1, b: 1, a: 1}
-    m_HighlightedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
-    m_PressedColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 1}
-    m_SelectedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
-    m_DisabledColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 0.5019608}
+    m_HighlightedColor: {r: 1.12, g: 1.12, b: 1.12, a: 1}
+    m_PressedColor: {r: 0.8, g: 0.8, b: 0.8, a: 1}
+    m_SelectedColor: {r: 1, g: 1, b: 1, a: 1}
+    m_DisabledColor: {r: 0.5, g: 0.5, b: 0.5, a: 0.7}
     m_ColorMultiplier: 1
     m_FadeDuration: 0.1
   m_SpriteState:
-    m_HighlightedSprite: {fileID: -1868854924, guid: 3ce156ba6e8ca0146b02edefc1f654f8, type: 3}
-    m_PressedSprite: {fileID: 1210071796, guid: 3ce156ba6e8ca0146b02edefc1f654f8, type: 3}
-    m_SelectedSprite: {fileID: 240162608, guid: 3ce156ba6e8ca0146b02edefc1f654f8, type: 3}
-    m_DisabledSprite: {fileID: -152123547, guid: 3ce156ba6e8ca0146b02edefc1f654f8, type: 3}
+    m_HighlightedSprite: {fileID: 0}
+    m_PressedSprite: {fileID: 0}
+    m_SelectedSprite: {fileID: 0}
+    m_DisabledSprite: {fileID: 0}
   m_AnimationTriggers:
     m_NormalTrigger: Normal
     m_HighlightedTrigger: Highlighted
@@ -1334,9 +1334,9 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 240162608, guid: 3ce156ba6e8ca0146b02edefc1f654f8, type: 3}
+  m_Sprite: {fileID: -336871495, guid: f62c4e492274a7e47a1861aac6ad1368, type: 3}
   m_Type: 0
-  m_PreserveAspect: 0
+  m_PreserveAspect: 1
   m_FillCenter: 1
   m_FillMethod: 4
   m_FillAmount: 1
@@ -1383,14 +1383,13 @@ RectTransform:
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
-  m_Children:
-  - {fileID: 1858637606}
+  m_Children: []
   m_Father: {fileID: 547426106}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0}
   m_AnchorMax: {x: 0.5, y: 0}
   m_AnchoredPosition: {x: 135, y: 36}
-  m_SizeDelta: {x: 240, y: 64}
+  m_SizeDelta: {x: 250, y: 64}
   m_Pivot: {x: 0.5, y: 0}
 --- !u!114 &107119654
 MonoBehaviour:
@@ -1401,7 +1400,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 107119652}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 1116743520}
+  m_Script: {fileID: 11500000, guid: 72e0ad7db0050a241bb5807f247b4006, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SpaceAcademyV2.ButtonFx
   hoverScale: 1.06
@@ -1429,10 +1428,10 @@ MonoBehaviour:
   m_Transition: 1
   m_Colors:
     m_NormalColor: {r: 1, g: 1, b: 1, a: 1}
-    m_HighlightedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
-    m_PressedColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 1}
-    m_SelectedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
-    m_DisabledColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 0.5019608}
+    m_HighlightedColor: {r: 1.12, g: 1.12, b: 1.12, a: 1}
+    m_PressedColor: {r: 0.8, g: 0.8, b: 0.8, a: 1}
+    m_SelectedColor: {r: 1, g: 1, b: 1, a: 1}
+    m_DisabledColor: {r: 0.5, g: 0.5, b: 0.5, a: 0.7}
     m_ColorMultiplier: 1
     m_FadeDuration: 0.1
   m_SpriteState:
@@ -1464,16 +1463,16 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 0.25, g: 0.5, b: 0.9, a: 1}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 0}
-  m_Type: 1
-  m_PreserveAspect: 0
+  m_Sprite: {fileID: -1378895219, guid: f62c4e492274a7e47a1861aac6ad1368, type: 3}
+  m_Type: 0
+  m_PreserveAspect: 1
   m_FillCenter: 1
   m_FillMethod: 4
   m_FillAmount: 1
@@ -1610,7 +1609,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 117980655}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 181451473}
+  m_Script: {fileID: 11500000, guid: c87759846a1b35f42ba53e44a3da6bc1, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SpaceAcademyV2.StarField
   count: 80
@@ -1821,7 +1820,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -1969266237, guid: 81333b1ab3ed31f498aeacee98e941dc, type: 3}
+  m_Sprite: {fileID: -1969266237, guid: bb4c25ea4de5ca54a8776f1e6d32effb, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -2087,8 +2086,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 250, y: -416}
-  m_SizeDelta: {x: 300, y: 52}
+  m_AnchoredPosition: {x: 70, y: -345}
+  m_SizeDelta: {x: 260, y: 62}
   m_Pivot: {x: 0, y: 1}
 --- !u!114 &160678377
 MonoBehaviour:
@@ -2099,7 +2098,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 160678375}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 1661318463}
+  m_Script: {fileID: 11500000, guid: 72e0ad7db0050a241bb5807f247b4006, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SpaceAcademyV2.ButtonFx
   hoverScale: 1.06
@@ -2124,20 +2123,20 @@ MonoBehaviour:
     m_SelectOnDown: {fileID: 0}
     m_SelectOnLeft: {fileID: 0}
     m_SelectOnRight: {fileID: 0}
-  m_Transition: 2
+  m_Transition: 1
   m_Colors:
     m_NormalColor: {r: 1, g: 1, b: 1, a: 1}
-    m_HighlightedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
-    m_PressedColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 1}
-    m_SelectedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
-    m_DisabledColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 0.5019608}
+    m_HighlightedColor: {r: 1.12, g: 1.12, b: 1.12, a: 1}
+    m_PressedColor: {r: 0.8, g: 0.8, b: 0.8, a: 1}
+    m_SelectedColor: {r: 1, g: 1, b: 1, a: 1}
+    m_DisabledColor: {r: 0.5, g: 0.5, b: 0.5, a: 0.7}
     m_ColorMultiplier: 1
     m_FadeDuration: 0.1
   m_SpriteState:
-    m_HighlightedSprite: {fileID: -1868854924, guid: 3ce156ba6e8ca0146b02edefc1f654f8, type: 3}
-    m_PressedSprite: {fileID: 1210071796, guid: 3ce156ba6e8ca0146b02edefc1f654f8, type: 3}
-    m_SelectedSprite: {fileID: 240162608, guid: 3ce156ba6e8ca0146b02edefc1f654f8, type: 3}
-    m_DisabledSprite: {fileID: -152123547, guid: 3ce156ba6e8ca0146b02edefc1f654f8, type: 3}
+    m_HighlightedSprite: {fileID: 0}
+    m_PressedSprite: {fileID: 0}
+    m_SelectedSprite: {fileID: 0}
+    m_DisabledSprite: {fileID: 0}
   m_AnimationTriggers:
     m_NormalTrigger: Normal
     m_HighlightedTrigger: Highlighted
@@ -2169,9 +2168,9 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 240162608, guid: 3ce156ba6e8ca0146b02edefc1f654f8, type: 3}
+  m_Sprite: {fileID: -55827337, guid: f62c4e492274a7e47a1861aac6ad1368, type: 3}
   m_Type: 0
-  m_PreserveAspect: 0
+  m_PreserveAspect: 1
   m_FillCenter: 1
   m_FillMethod: 4
   m_FillAmount: 1
@@ -2319,7 +2318,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 1294787851, guid: 327e7935097e01949901e2707c4b460c, type: 3}
+  m_Sprite: {fileID: 1294787851, guid: 354aebdef4e29ed49856605f758a4a75, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -2387,21 +2386,6 @@ CanvasGroup:
   m_Interactable: 1
   m_BlocksRaycasts: 1
   m_IgnoreParentGroups: 0
---- !u!115 &181451473
-MonoScript:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_Name: 
-  serializedVersion: 7
-  m_DefaultReferences: {}
-  m_Icon: {fileID: 0}
-  m_Type: 0
-  m_ExecutionOrder: 0
-  m_ClassName: StarField
-  m_Namespace: SpaceAcademyV2
-  m_AssemblyName: Assembly-CSharp
 --- !u!1 &185191750
 GameObject:
   m_ObjectHideFlags: 0
@@ -2737,21 +2721,6 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 205740113}
   m_CullTransparentMesh: 1
---- !u!115 &206721846
-MonoScript:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_Name: 
-  serializedVersion: 7
-  m_DefaultReferences: {}
-  m_Icon: {fileID: 0}
-  m_Type: 0
-  m_ExecutionOrder: 0
-  m_ClassName: SkinManager
-  m_Namespace: SpaceAcademyV2
-  m_AssemblyName: Assembly-CSharp
 --- !u!1 &215018334
 GameObject:
   m_ObjectHideFlags: 0
@@ -2809,7 +2778,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -751861471, guid: d8578cdec8d50984da9d64025d7b55c4, type: 3}
+  m_Sprite: {fileID: -751861471, guid: ed69f4636c81a8b47a859facf091340c, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -2959,7 +2928,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 1676501297, guid: 81333b1ab3ed31f498aeacee98e941dc, type: 3}
+  m_Sprite: {fileID: 1676501297, guid: bb4c25ea4de5ca54a8776f1e6d32effb, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -3109,7 +3078,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 260892870, guid: d8578cdec8d50984da9d64025d7b55c4, type: 3}
+  m_Sprite: {fileID: 260892870, guid: ed69f4636c81a8b47a859facf091340c, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -3184,7 +3153,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -690168050, guid: 81333b1ab3ed31f498aeacee98e941dc, type: 3}
+  m_Sprite: {fileID: -690168050, guid: bb4c25ea4de5ca54a8776f1e6d32effb, type: 3}
   m_Type: 0
   m_PreserveAspect: 1
   m_FillCenter: 1
@@ -3622,7 +3591,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -1067941752, guid: a9da6e01375c8354db442d3b74c84f5c, type: 3}
+  m_Sprite: {fileID: -1067941752, guid: 9a3eee8d7c00b7c4fa125d8dcf31abed, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -3649,7 +3618,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 274535715}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 1126256287}
+  m_Script: {fileID: 11500000, guid: 72e0ad7db0050a241bb5807f247b4006, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SpaceAcademyV2.ButtonFx
   hoverScale: 1.06
@@ -3713,7 +3682,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 1545502757, guid: 11964d6b573db7f429465d5af98dd203, type: 3}
+  m_Sprite: {fileID: 1545502757, guid: 03494a4cd3bd5344db601e36aa73031f, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -3933,7 +3902,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 2146549624, guid: 81333b1ab3ed31f498aeacee98e941dc, type: 3}
+  m_Sprite: {fileID: 2146549624, guid: bb4c25ea4de5ca54a8776f1e6d32effb, type: 3}
   m_Type: 0
   m_PreserveAspect: 1
   m_FillCenter: 1
@@ -4037,7 +4006,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 1922831488, guid: 25a5fb542acebf94daeece435f285d42, type: 3}
+  m_Sprite: {fileID: 1922831488, guid: 92428952fd8241b4bbc8f2bc8b14762d, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -4324,7 +4293,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -1703383690, guid: 81333b1ab3ed31f498aeacee98e941dc, type: 3}
+  m_Sprite: {fileID: -1703383690, guid: bb4c25ea4de5ca54a8776f1e6d32effb, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -4718,7 +4687,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -220903568, guid: c9dad548c94d5e94e98f1184b208f047, type: 3}
+  m_Sprite: {fileID: -220903568, guid: 52ad8762683fb9b4bbc680b7ccf6da5c, type: 3}
   m_Type: 0
   m_PreserveAspect: 1
   m_FillCenter: 1
@@ -4785,7 +4754,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 339998509}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 1661318463}
+  m_Script: {fileID: 11500000, guid: 72e0ad7db0050a241bb5807f247b4006, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SpaceAcademyV2.ButtonFx
   hoverScale: 1.06
@@ -4855,7 +4824,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 346411709, guid: cd6e74619da381f45a72752b1545728d, type: 3}
+  m_Sprite: {fileID: 346411709, guid: 2f044fd5e8cb5d74ab92f157d4eb9c0b, type: 3}
   m_Type: 0
   m_PreserveAspect: 1
   m_FillCenter: 1
@@ -4882,7 +4851,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 339998509}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 1126256287}
+  m_Script: {fileID: 11500000, guid: 72e0ad7db0050a241bb5807f247b4006, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SpaceAcademyV2.ButtonFx
   hoverScale: 1.06
@@ -4945,7 +4914,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -631713617, guid: 81333b1ab3ed31f498aeacee98e941dc, type: 3}
+  m_Sprite: {fileID: -631713617, guid: bb4c25ea4de5ca54a8776f1e6d32effb, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -5020,7 +4989,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -2059405435, guid: dc8ce6f9374e743468e945edff40fe7e, type: 3}
+  m_Sprite: {fileID: -2059405435, guid: 2780ce3c413cedc46a74f0cb6a211fa9, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -5245,7 +5214,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -1067941752, guid: a9da6e01375c8354db442d3b74c84f5c, type: 3}
+  m_Sprite: {fileID: -1067941752, guid: 9a3eee8d7c00b7c4fa125d8dcf31abed, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -5744,7 +5713,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -2062248969, guid: dc8ce6f9374e743468e945edff40fe7e, type: 3}
+  m_Sprite: {fileID: -2062248969, guid: 2780ce3c413cedc46a74f0cb6a211fa9, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -5811,7 +5780,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 406269231}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 1661318463}
+  m_Script: {fileID: 11500000, guid: 72e0ad7db0050a241bb5807f247b4006, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SpaceAcademyV2.ButtonFx
   hoverScale: 1.06
@@ -5881,7 +5850,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -797239763, guid: db22f2cebfd5e7b49a42a2d8aeff5cea, type: 3}
+  m_Sprite: {fileID: -797239763, guid: c06cd6fc4b403e9428c37815fe8985fc, type: 3}
   m_Type: 0
   m_PreserveAspect: 1
   m_FillCenter: 1
@@ -5908,7 +5877,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 406269231}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 1126256287}
+  m_Script: {fileID: 11500000, guid: 72e0ad7db0050a241bb5807f247b4006, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SpaceAcademyV2.ButtonFx
   hoverScale: 1.06
@@ -6104,7 +6073,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 417115216}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 1116743520}
+  m_Script: {fileID: 11500000, guid: 72e0ad7db0050a241bb5807f247b4006, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SpaceAcademyV2.ButtonFx
   hoverScale: 1.06
@@ -6500,7 +6469,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 1489944023, guid: dc8ce6f9374e743468e945edff40fe7e, type: 3}
+  m_Sprite: {fileID: 1489944023, guid: 5fda7beabd3bc5447aa02a2c6ec04d76, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -6625,6 +6594,8 @@ RectTransform:
   - {fileID: 2107641460}
   - {fileID: 276137384}
   - {fileID: 1503579489}
+  - {fileID: 1165108711}
+  - {fileID: 1275311216}
   m_Father: {fileID: 1847020938}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
@@ -6838,7 +6809,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 1676501297, guid: 81333b1ab3ed31f498aeacee98e941dc, type: 3}
+  m_Sprite: {fileID: 1676501297, guid: bb4c25ea4de5ca54a8776f1e6d32effb, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -7322,19 +7293,19 @@ MonoBehaviour:
   bubble: {fileID: 1486851447}
   bubbleText: {fileID: 1108818613}
   idleFrames:
-  - {fileID: -1783799404, guid: 11964d6b573db7f429465d5af98dd203, type: 3}
-  - {fileID: -563932987, guid: 11964d6b573db7f429465d5af98dd203, type: 3}
-  - {fileID: -1502232683, guid: 11964d6b573db7f429465d5af98dd203, type: 3}
-  - {fileID: -362510, guid: 11964d6b573db7f429465d5af98dd203, type: 3}
+  - {fileID: -1783799404, guid: 03494a4cd3bd5344db601e36aa73031f, type: 3}
+  - {fileID: -563932987, guid: 03494a4cd3bd5344db601e36aa73031f, type: 3}
+  - {fileID: -1502232683, guid: 03494a4cd3bd5344db601e36aa73031f, type: 3}
+  - {fileID: -362510, guid: 03494a4cd3bd5344db601e36aa73031f, type: 3}
   talkFrames:
-  - {fileID: -527213905, guid: 11964d6b573db7f429465d5af98dd203, type: 3}
-  - {fileID: -1461394389, guid: 11964d6b573db7f429465d5af98dd203, type: 3}
-  - {fileID: 949402084, guid: 11964d6b573db7f429465d5af98dd203, type: 3}
-  - {fileID: -1369293232, guid: 11964d6b573db7f429465d5af98dd203, type: 3}
+  - {fileID: -527213905, guid: 03494a4cd3bd5344db601e36aa73031f, type: 3}
+  - {fileID: -1461394389, guid: 03494a4cd3bd5344db601e36aa73031f, type: 3}
+  - {fileID: 949402084, guid: 03494a4cd3bd5344db601e36aa73031f, type: 3}
+  - {fileID: -1369293232, guid: 03494a4cd3bd5344db601e36aa73031f, type: 3}
   thinkFrames: []
   teachFrames: []
-  happy: {fileID: -2007074827, guid: 11964d6b573db7f429465d5af98dd203, type: 3}
-  sad: {fileID: -34539738, guid: 11964d6b573db7f429465d5af98dd203, type: 3}
+  happy: {fileID: -2007074827, guid: 03494a4cd3bd5344db601e36aa73031f, type: 3}
+  sad: {fileID: -34539738, guid: 03494a4cd3bd5344db601e36aa73031f, type: 3}
 --- !u!1 &461741191
 GameObject:
   m_ObjectHideFlags: 0
@@ -7722,7 +7693,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 5368379, guid: 327e7935097e01949901e2707c4b460c, type: 3}
+  m_Sprite: {fileID: 5368379, guid: 354aebdef4e29ed49856605f758a4a75, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -7805,7 +7776,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 501468595}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 181451473}
+  m_Script: {fileID: 11500000, guid: c87759846a1b35f42ba53e44a3da6bc1, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SpaceAcademyV2.StarField
   count: 60
@@ -8079,7 +8050,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -1067941752, guid: a9da6e01375c8354db442d3b74c84f5c, type: 3}
+  m_Sprite: {fileID: -1067941752, guid: 9a3eee8d7c00b7c4fa125d8dcf31abed, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -8106,7 +8077,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 532286903}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 1126256287}
+  m_Script: {fileID: 11500000, guid: 72e0ad7db0050a241bb5807f247b4006, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SpaceAcademyV2.ButtonFx
   hoverScale: 1.06
@@ -8435,7 +8406,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 539577612}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 1661318463}
+  m_Script: {fileID: 11500000, guid: 72e0ad7db0050a241bb5807f247b4006, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SpaceAcademyV2.ButtonFx
   hoverScale: 1.06
@@ -8470,10 +8441,10 @@ MonoBehaviour:
     m_ColorMultiplier: 1
     m_FadeDuration: 0.1
   m_SpriteState:
-    m_HighlightedSprite: {fileID: -936579950, guid: 3ce156ba6e8ca0146b02edefc1f654f8, type: 3}
-    m_PressedSprite: {fileID: -1673386775, guid: 3ce156ba6e8ca0146b02edefc1f654f8, type: 3}
-    m_SelectedSprite: {fileID: 1190780141, guid: 3ce156ba6e8ca0146b02edefc1f654f8, type: 3}
-    m_DisabledSprite: {fileID: -454598219, guid: 3ce156ba6e8ca0146b02edefc1f654f8, type: 3}
+    m_HighlightedSprite: {fileID: -936579950, guid: 985dbdcd6c850b340904bf0e99e276a7, type: 3}
+    m_PressedSprite: {fileID: -1673386775, guid: 985dbdcd6c850b340904bf0e99e276a7, type: 3}
+    m_SelectedSprite: {fileID: 1190780141, guid: 985dbdcd6c850b340904bf0e99e276a7, type: 3}
+    m_DisabledSprite: {fileID: -454598219, guid: 985dbdcd6c850b340904bf0e99e276a7, type: 3}
   m_AnimationTriggers:
     m_NormalTrigger: Normal
     m_HighlightedTrigger: Highlighted
@@ -8505,7 +8476,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 1190780141, guid: 3ce156ba6e8ca0146b02edefc1f654f8, type: 3}
+  m_Sprite: {fileID: 1190780141, guid: 985dbdcd6c850b340904bf0e99e276a7, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -8532,7 +8503,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 539577612}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 1126256287}
+  m_Script: {fileID: 11500000, guid: 72e0ad7db0050a241bb5807f247b4006, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SpaceAcademyV2.ButtonFx
   hoverScale: 1.06
@@ -8717,7 +8688,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -906663855, guid: 8a4894ec73c1c124aaa403fc2db567ec, type: 3}
+  m_Sprite: {fileID: -906663855, guid: 19e2faf63c72946479de2ba67adf641c, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -8992,7 +8963,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -1067941752, guid: a9da6e01375c8354db442d3b74c84f5c, type: 3}
+  m_Sprite: {fileID: -1067941752, guid: 9a3eee8d7c00b7c4fa125d8dcf31abed, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -9019,7 +8990,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 596003288}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 1126256287}
+  m_Script: {fileID: 11500000, guid: 72e0ad7db0050a241bb5807f247b4006, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SpaceAcademyV2.ButtonFx
   hoverScale: 1.06
@@ -9280,7 +9251,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -1067941752, guid: a9da6e01375c8354db442d3b74c84f5c, type: 3}
+  m_Sprite: {fileID: -1067941752, guid: 9a3eee8d7c00b7c4fa125d8dcf31abed, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -9307,7 +9278,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 607516903}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 1126256287}
+  m_Script: {fileID: 11500000, guid: 72e0ad7db0050a241bb5807f247b4006, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SpaceAcademyV2.ButtonFx
   hoverScale: 1.06
@@ -9574,7 +9545,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 638592464}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 1661318463}
+  m_Script: {fileID: 11500000, guid: 72e0ad7db0050a241bb5807f247b4006, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SpaceAcademyV2.ButtonFx
   hoverScale: 1.06
@@ -9608,7 +9579,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -70595619, guid: cd6e74619da381f45a72752b1545728d, type: 3}
+  m_Sprite: {fileID: -70595619, guid: 2f044fd5e8cb5d74ab92f157d4eb9c0b, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -9671,7 +9642,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 638592464}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 1126256287}
+  m_Script: {fileID: 11500000, guid: 72e0ad7db0050a241bb5807f247b4006, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SpaceAcademyV2.ButtonFx
   hoverScale: 1.06
@@ -9715,7 +9686,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 5368379, guid: 327e7935097e01949901e2707c4b460c, type: 3}
+  m_Sprite: {fileID: 5368379, guid: 354aebdef4e29ed49856605f758a4a75, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -9809,7 +9780,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 5368379, guid: 327e7935097e01949901e2707c4b460c, type: 3}
+  m_Sprite: {fileID: 5368379, guid: 354aebdef4e29ed49856605f758a4a75, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -9865,7 +9836,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 5368379, guid: 327e7935097e01949901e2707c4b460c, type: 3}
+  m_Sprite: {fileID: 5368379, guid: 354aebdef4e29ed49856605f758a4a75, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -10131,7 +10102,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 1767076282, guid: dc8ce6f9374e743468e945edff40fe7e, type: 3}
+  m_Sprite: {fileID: 1767076282, guid: 5fda7beabd3bc5447aa02a2c6ec04d76, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -10198,7 +10169,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 686749643}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 1661318463}
+  m_Script: {fileID: 11500000, guid: 72e0ad7db0050a241bb5807f247b4006, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SpaceAcademyV2.ButtonFx
   hoverScale: 1.06
@@ -10233,10 +10204,10 @@ MonoBehaviour:
     m_ColorMultiplier: 1
     m_FadeDuration: 0.1
   m_SpriteState:
-    m_HighlightedSprite: {fileID: -1240305508, guid: 3ce156ba6e8ca0146b02edefc1f654f8, type: 3}
-    m_PressedSprite: {fileID: 1439214383, guid: 3ce156ba6e8ca0146b02edefc1f654f8, type: 3}
-    m_SelectedSprite: {fileID: -736804599, guid: 3ce156ba6e8ca0146b02edefc1f654f8, type: 3}
-    m_DisabledSprite: {fileID: 1181970417, guid: 3ce156ba6e8ca0146b02edefc1f654f8, type: 3}
+    m_HighlightedSprite: {fileID: -1240305508, guid: 985dbdcd6c850b340904bf0e99e276a7, type: 3}
+    m_PressedSprite: {fileID: 1439214383, guid: 985dbdcd6c850b340904bf0e99e276a7, type: 3}
+    m_SelectedSprite: {fileID: -736804599, guid: 985dbdcd6c850b340904bf0e99e276a7, type: 3}
+    m_DisabledSprite: {fileID: 1181970417, guid: 985dbdcd6c850b340904bf0e99e276a7, type: 3}
   m_AnimationTriggers:
     m_NormalTrigger: Normal
     m_HighlightedTrigger: Highlighted
@@ -10268,7 +10239,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -736804599, guid: 3ce156ba6e8ca0146b02edefc1f654f8, type: 3}
+  m_Sprite: {fileID: -736804599, guid: 985dbdcd6c850b340904bf0e99e276a7, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -10295,7 +10266,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 686749643}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 1126256287}
+  m_Script: {fileID: 11500000, guid: 72e0ad7db0050a241bb5807f247b4006, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SpaceAcademyV2.ButtonFx
   hoverScale: 1.06
@@ -10351,7 +10322,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 690959153}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 1126256287}
+  m_Script: {fileID: 11500000, guid: 72e0ad7db0050a241bb5807f247b4006, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SpaceAcademyV2.ButtonFx
   hoverScale: 1.06
@@ -10385,7 +10356,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -1067941752, guid: a9da6e01375c8354db442d3b74c84f5c, type: 3}
+  m_Sprite: {fileID: -1067941752, guid: 9a3eee8d7c00b7c4fa125d8dcf31abed, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -10496,7 +10467,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 5368379, guid: 327e7935097e01949901e2707c4b460c, type: 3}
+  m_Sprite: {fileID: 5368379, guid: 354aebdef4e29ed49856605f758a4a75, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -10567,7 +10538,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 709318559}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 1116743520}
+  m_Script: {fileID: 11500000, guid: 72e0ad7db0050a241bb5807f247b4006, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SpaceAcademyV2.ButtonFx
   hoverScale: 1.06
@@ -10914,7 +10885,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -751861471, guid: d8578cdec8d50984da9d64025d7b55c4, type: 3}
+  m_Sprite: {fileID: -751861471, guid: 28f999073f0376b47b2e5fabf476a5ce, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -11067,7 +11038,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 5368379, guid: 327e7935097e01949901e2707c4b460c, type: 3}
+  m_Sprite: {fileID: 5368379, guid: 354aebdef4e29ed49856605f758a4a75, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -11279,7 +11250,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 1767076282, guid: dc8ce6f9374e743468e945edff40fe7e, type: 3}
+  m_Sprite: {fileID: 1767076282, guid: 2780ce3c413cedc46a74f0cb6a211fa9, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -11595,6 +11566,7 @@ RectTransform:
   - {fileID: 1752353197}
   - {fileID: 1179215698}
   - {fileID: 1523248624}
+  - {fileID: 1778201237}
   m_Father: {fileID: 1847020938}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
@@ -11734,7 +11706,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -2062248969, guid: dc8ce6f9374e743468e945edff40fe7e, type: 3}
+  m_Sprite: {fileID: -2062248969, guid: 5fda7beabd3bc5447aa02a2c6ec04d76, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -11809,7 +11781,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -517364013, guid: dc8ce6f9374e743468e945edff40fe7e, type: 3}
+  m_Sprite: {fileID: -517364013, guid: 5fda7beabd3bc5447aa02a2c6ec04d76, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -12376,7 +12348,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 5368379, guid: 327e7935097e01949901e2707c4b460c, type: 3}
+  m_Sprite: {fileID: 5368379, guid: 354aebdef4e29ed49856605f758a4a75, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -12444,7 +12416,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 829664158}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 1126256287}
+  m_Script: {fileID: 11500000, guid: 72e0ad7db0050a241bb5807f247b4006, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SpaceAcademyV2.ButtonFx
   hoverScale: 1.06
@@ -12478,7 +12450,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -1067941752, guid: a9da6e01375c8354db442d3b74c84f5c, type: 3}
+  m_Sprite: {fileID: -1067941752, guid: 9a3eee8d7c00b7c4fa125d8dcf31abed, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -12718,7 +12690,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 839541142}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 1661318463}
+  m_Script: {fileID: 11500000, guid: 72e0ad7db0050a241bb5807f247b4006, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SpaceAcademyV2.ButtonFx
   hoverScale: 1.06
@@ -12753,10 +12725,10 @@ MonoBehaviour:
     m_ColorMultiplier: 1
     m_FadeDuration: 0.1
   m_SpriteState:
-    m_HighlightedSprite: {fileID: -1863323583, guid: 3ce156ba6e8ca0146b02edefc1f654f8, type: 3}
-    m_PressedSprite: {fileID: 2101078656, guid: 3ce156ba6e8ca0146b02edefc1f654f8, type: 3}
-    m_SelectedSprite: {fileID: 427925196, guid: 3ce156ba6e8ca0146b02edefc1f654f8, type: 3}
-    m_DisabledSprite: {fileID: -391970175, guid: 3ce156ba6e8ca0146b02edefc1f654f8, type: 3}
+    m_HighlightedSprite: {fileID: -1863323583, guid: 985dbdcd6c850b340904bf0e99e276a7, type: 3}
+    m_PressedSprite: {fileID: 2101078656, guid: 985dbdcd6c850b340904bf0e99e276a7, type: 3}
+    m_SelectedSprite: {fileID: 427925196, guid: 985dbdcd6c850b340904bf0e99e276a7, type: 3}
+    m_DisabledSprite: {fileID: -391970175, guid: 985dbdcd6c850b340904bf0e99e276a7, type: 3}
   m_AnimationTriggers:
     m_NormalTrigger: Normal
     m_HighlightedTrigger: Highlighted
@@ -12788,7 +12760,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 427925196, guid: 3ce156ba6e8ca0146b02edefc1f654f8, type: 3}
+  m_Sprite: {fileID: 427925196, guid: 985dbdcd6c850b340904bf0e99e276a7, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -12815,7 +12787,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 839541142}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 1126256287}
+  m_Script: {fileID: 11500000, guid: 72e0ad7db0050a241bb5807f247b4006, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SpaceAcademyV2.ButtonFx
   hoverScale: 1.06
@@ -13091,7 +13063,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 131316959, guid: 25a5fb542acebf94daeece435f285d42, type: 3}
+  m_Sprite: {fileID: 131316959, guid: 92428952fd8241b4bbc8f2bc8b14762d, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -13234,7 +13206,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 872430565}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 1126256287}
+  m_Script: {fileID: 11500000, guid: 72e0ad7db0050a241bb5807f247b4006, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SpaceAcademyV2.ButtonFx
   hoverScale: 1.06
@@ -13268,7 +13240,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -1067941752, guid: a9da6e01375c8354db442d3b74c84f5c, type: 3}
+  m_Sprite: {fileID: -1067941752, guid: 9a3eee8d7c00b7c4fa125d8dcf31abed, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -13379,7 +13351,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 5368379, guid: 327e7935097e01949901e2707c4b460c, type: 3}
+  m_Sprite: {fileID: 5368379, guid: 354aebdef4e29ed49856605f758a4a75, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -13865,7 +13837,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 2040483369, guid: dc8ce6f9374e743468e945edff40fe7e, type: 3}
+  m_Sprite: {fileID: 2040483369, guid: 5fda7beabd3bc5447aa02a2c6ec04d76, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -13988,7 +13960,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -1067941752, guid: a9da6e01375c8354db442d3b74c84f5c, type: 3}
+  m_Sprite: {fileID: -1067941752, guid: 9a3eee8d7c00b7c4fa125d8dcf31abed, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -14015,7 +13987,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 894208487}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 1126256287}
+  m_Script: {fileID: 11500000, guid: 72e0ad7db0050a241bb5807f247b4006, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SpaceAcademyV2.ButtonFx
   hoverScale: 1.06
@@ -14215,7 +14187,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -2058609320, guid: 89746842f31fad941b4e7b4a3de68f1f, type: 3}
+  m_Sprite: {fileID: -2058609320, guid: 1d3daf62d405b7941b1fdba9870ca942, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -14427,7 +14399,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -1703383690, guid: 81333b1ab3ed31f498aeacee98e941dc, type: 3}
+  m_Sprite: {fileID: -1703383690, guid: bb4c25ea4de5ca54a8776f1e6d32effb, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -14483,7 +14455,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 5368379, guid: 327e7935097e01949901e2707c4b460c, type: 3}
+  m_Sprite: {fileID: 5368379, guid: 354aebdef4e29ed49856605f758a4a75, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -14652,7 +14624,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 920281032}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 1116743520}
+  m_Script: {fileID: 11500000, guid: 72e0ad7db0050a241bb5807f247b4006, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SpaceAcademyV2.ButtonFx
   hoverScale: 1.06
@@ -14805,7 +14777,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 20664041, guid: 81333b1ab3ed31f498aeacee98e941dc, type: 3}
+  m_Sprite: {fileID: 20664041, guid: bb4c25ea4de5ca54a8776f1e6d32effb, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -14990,7 +14962,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 5368379, guid: 327e7935097e01949901e2707c4b460c, type: 3}
+  m_Sprite: {fileID: 5368379, guid: 354aebdef4e29ed49856605f758a4a75, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -15442,7 +15414,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -1576199785, guid: dc8ce6f9374e743468e945edff40fe7e, type: 3}
+  m_Sprite: {fileID: -1576199785, guid: 5fda7beabd3bc5447aa02a2c6ec04d76, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -15592,7 +15564,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 2040483369, guid: dc8ce6f9374e743468e945edff40fe7e, type: 3}
+  m_Sprite: {fileID: 2040483369, guid: 2780ce3c413cedc46a74f0cb6a211fa9, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -15667,7 +15639,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 911816262, guid: 327e7935097e01949901e2707c4b460c, type: 3}
+  m_Sprite: {fileID: 911816262, guid: 354aebdef4e29ed49856605f758a4a75, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -15862,20 +15834,20 @@ MonoBehaviour:
     m_SelectOnDown: {fileID: 0}
     m_SelectOnLeft: {fileID: 0}
     m_SelectOnRight: {fileID: 0}
-  m_Transition: 2
+  m_Transition: 1
   m_Colors:
     m_NormalColor: {r: 1, g: 1, b: 1, a: 1}
-    m_HighlightedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
-    m_PressedColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 1}
-    m_SelectedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
-    m_DisabledColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 0.5019608}
+    m_HighlightedColor: {r: 1.12, g: 1.12, b: 1.12, a: 1}
+    m_PressedColor: {r: 0.8, g: 0.8, b: 0.8, a: 1}
+    m_SelectedColor: {r: 1, g: 1, b: 1, a: 1}
+    m_DisabledColor: {r: 0.5, g: 0.5, b: 0.5, a: 0.7}
     m_ColorMultiplier: 1
     m_FadeDuration: 0.1
   m_SpriteState:
-    m_HighlightedSprite: {fileID: -1111931960, guid: c9a24f8ca908c644dbf41473694e20ec, type: 3}
-    m_PressedSprite: {fileID: 1856460038, guid: c9a24f8ca908c644dbf41473694e20ec, type: 3}
-    m_SelectedSprite: {fileID: 1561335849, guid: c9a24f8ca908c644dbf41473694e20ec, type: 3}
-    m_DisabledSprite: {fileID: -824649657, guid: c9a24f8ca908c644dbf41473694e20ec, type: 3}
+    m_HighlightedSprite: {fileID: 0}
+    m_PressedSprite: {fileID: 0}
+    m_SelectedSprite: {fileID: 0}
+    m_DisabledSprite: {fileID: 0}
   m_AnimationTriggers:
     m_NormalTrigger: Normal
     m_HighlightedTrigger: Highlighted
@@ -15907,9 +15879,9 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 1561335849, guid: c9a24f8ca908c644dbf41473694e20ec, type: 3}
+  m_Sprite: {fileID: -1777952728, guid: f62c4e492274a7e47a1861aac6ad1368, type: 3}
   m_Type: 0
-  m_PreserveAspect: 0
+  m_PreserveAspect: 1
   m_FillCenter: 1
   m_FillMethod: 4
   m_FillAmount: 1
@@ -15926,7 +15898,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 1028654254}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 1661318463}
+  m_Script: {fileID: 11500000, guid: 72e0ad7db0050a241bb5807f247b4006, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SpaceAcademyV2.ButtonFx
   hoverScale: 1.06
@@ -15956,8 +15928,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 455, y: -344}
-  m_SizeDelta: {x: 99, y: 64}
+  m_AnchoredPosition: {x: 545, y: -342}
+  m_SizeDelta: {x: 200, y: 67}
   m_Pivot: {x: 0, y: 1}
 --- !u!114 &1028654260
 MonoBehaviour:
@@ -15968,7 +15940,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 1028654254}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 1126256287}
+  m_Script: {fileID: 11500000, guid: 72e0ad7db0050a241bb5807f247b4006, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SpaceAcademyV2.ButtonFx
   hoverScale: 1.06
@@ -16160,7 +16132,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 1034519224}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 1661318463}
+  m_Script: {fileID: 11500000, guid: 72e0ad7db0050a241bb5807f247b4006, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SpaceAcademyV2.ButtonFx
   hoverScale: 1.06
@@ -16195,10 +16167,10 @@ MonoBehaviour:
     m_ColorMultiplier: 1
     m_FadeDuration: 0.1
   m_SpriteState:
-    m_HighlightedSprite: {fileID: -1868854924, guid: 3ce156ba6e8ca0146b02edefc1f654f8, type: 3}
-    m_PressedSprite: {fileID: 1210071796, guid: 3ce156ba6e8ca0146b02edefc1f654f8, type: 3}
-    m_SelectedSprite: {fileID: 240162608, guid: 3ce156ba6e8ca0146b02edefc1f654f8, type: 3}
-    m_DisabledSprite: {fileID: -152123547, guid: 3ce156ba6e8ca0146b02edefc1f654f8, type: 3}
+    m_HighlightedSprite: {fileID: -1868854924, guid: 985dbdcd6c850b340904bf0e99e276a7, type: 3}
+    m_PressedSprite: {fileID: 1210071796, guid: 985dbdcd6c850b340904bf0e99e276a7, type: 3}
+    m_SelectedSprite: {fileID: 240162608, guid: 985dbdcd6c850b340904bf0e99e276a7, type: 3}
+    m_DisabledSprite: {fileID: -152123547, guid: 985dbdcd6c850b340904bf0e99e276a7, type: 3}
   m_AnimationTriggers:
     m_NormalTrigger: Normal
     m_HighlightedTrigger: Highlighted
@@ -16230,7 +16202,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 240162608, guid: 3ce156ba6e8ca0146b02edefc1f654f8, type: 3}
+  m_Sprite: {fileID: 240162608, guid: 985dbdcd6c850b340904bf0e99e276a7, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -16257,7 +16229,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 1034519224}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 1126256287}
+  m_Script: {fileID: 11500000, guid: 72e0ad7db0050a241bb5807f247b4006, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SpaceAcademyV2.ButtonFx
   hoverScale: 1.06
@@ -16301,7 +16273,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 5368379, guid: 327e7935097e01949901e2707c4b460c, type: 3}
+  m_Sprite: {fileID: 5368379, guid: 354aebdef4e29ed49856605f758a4a75, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -16887,7 +16859,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 1075935131}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 1126256287}
+  m_Script: {fileID: 11500000, guid: 72e0ad7db0050a241bb5807f247b4006, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SpaceAcademyV2.ButtonFx
   hoverScale: 1.06
@@ -16921,7 +16893,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -1067941752, guid: a9da6e01375c8354db442d3b74c84f5c, type: 3}
+  m_Sprite: {fileID: -1067941752, guid: 9a3eee8d7c00b7c4fa125d8dcf31abed, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -17032,7 +17004,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -631713617, guid: 81333b1ab3ed31f498aeacee98e941dc, type: 3}
+  m_Sprite: {fileID: -631713617, guid: bb4c25ea4de5ca54a8776f1e6d32effb, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -17474,21 +17446,6 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1116053727}
   m_CullTransparentMesh: 1
---- !u!115 &1116743520
-MonoScript:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_Name: 
-  serializedVersion: 7
-  m_DefaultReferences: {}
-  m_Icon: {fileID: 0}
-  m_Type: 0
-  m_ExecutionOrder: 0
-  m_ClassName: ButtonFx
-  m_Namespace: SpaceAcademyV2
-  m_AssemblyName: Assembly-CSharp
 --- !u!1 &1117327984
 GameObject:
   m_ObjectHideFlags: 0
@@ -17538,7 +17495,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 1117327984}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 1661318463}
+  m_Script: {fileID: 11500000, guid: 72e0ad7db0050a241bb5807f247b4006, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SpaceAcademyV2.ButtonFx
   hoverScale: 1.06
@@ -17608,7 +17565,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -1763575007, guid: cd6e74619da381f45a72752b1545728d, type: 3}
+  m_Sprite: {fileID: -1763575007, guid: 2f044fd5e8cb5d74ab92f157d4eb9c0b, type: 3}
   m_Type: 0
   m_PreserveAspect: 1
   m_FillCenter: 1
@@ -17635,27 +17592,12 @@ MonoBehaviour:
   m_GameObject: {fileID: 1117327984}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 1126256287}
+  m_Script: {fileID: 11500000, guid: 72e0ad7db0050a241bb5807f247b4006, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SpaceAcademyV2.ButtonFx
   hoverScale: 1.06
   pressScale: 0.94
   silent: 0
---- !u!115 &1126256287
-MonoScript:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_Name: 
-  serializedVersion: 7
-  m_DefaultReferences: {}
-  m_Icon: {fileID: 0}
-  m_Type: 0
-  m_ExecutionOrder: 0
-  m_ClassName: ButtonFx
-  m_Namespace: SpaceAcademyV2
-  m_AssemblyName: Assembly-CSharp
 --- !u!1 &1142130418
 GameObject:
   m_ObjectHideFlags: 0
@@ -17850,7 +17792,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -1009207656, guid: 25a5fb542acebf94daeece435f285d42, type: 3}
+  m_Sprite: {fileID: -1009207656, guid: 92428952fd8241b4bbc8f2bc8b14762d, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -17917,7 +17859,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 1146176513}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 1126256287}
+  m_Script: {fileID: 11500000, guid: 72e0ad7db0050a241bb5807f247b4006, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SpaceAcademyV2.ButtonFx
   hoverScale: 1.06
@@ -17932,7 +17874,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 1146176513}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 1661318463}
+  m_Script: {fileID: 11500000, guid: 72e0ad7db0050a241bb5807f247b4006, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SpaceAcademyV2.ButtonFx
   hoverScale: 1.06
@@ -18002,7 +17944,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -281957393, guid: db22f2cebfd5e7b49a42a2d8aeff5cea, type: 3}
+  m_Sprite: {fileID: -281957393, guid: c06cd6fc4b403e9428c37815fe8985fc, type: 3}
   m_Type: 0
   m_PreserveAspect: 1
   m_FillCenter: 1
@@ -18282,7 +18224,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 1160595494}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 1126256287}
+  m_Script: {fileID: 11500000, guid: 72e0ad7db0050a241bb5807f247b4006, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SpaceAcademyV2.ButtonFx
   hoverScale: 1.06
@@ -18316,7 +18258,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -1067941752, guid: a9da6e01375c8354db442d3b74c84f5c, type: 3}
+  m_Sprite: {fileID: -1067941752, guid: 9a3eee8d7c00b7c4fa125d8dcf31abed, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -18521,6 +18463,142 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1163928488}
   m_CullTransparentMesh: 1
+--- !u!1 &1165108706
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1165108711}
+  - component: {fileID: 1165108710}
+  - component: {fileID: 1165108708}
+  - component: {fileID: 1165108707}
+  - component: {fileID: 1165108709}
+  m_Layer: 0
+  m_Name: MenuButton
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1165108707
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1165108706}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4e29b1a8efbd4b44bb3f3716e73f07ff, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Button
+  m_Navigation:
+    m_Mode: 3
+    m_WrapAround: 0
+    m_SelectOnUp: {fileID: 0}
+    m_SelectOnDown: {fileID: 0}
+    m_SelectOnLeft: {fileID: 0}
+    m_SelectOnRight: {fileID: 0}
+  m_Transition: 1
+  m_Colors:
+    m_NormalColor: {r: 1, g: 1, b: 1, a: 1}
+    m_HighlightedColor: {r: 1.12, g: 1.12, b: 1.12, a: 1}
+    m_PressedColor: {r: 0.8, g: 0.8, b: 0.8, a: 1}
+    m_SelectedColor: {r: 1, g: 1, b: 1, a: 1}
+    m_DisabledColor: {r: 0.5, g: 0.5, b: 0.5, a: 0.7}
+    m_ColorMultiplier: 1
+    m_FadeDuration: 0.1
+  m_SpriteState:
+    m_HighlightedSprite: {fileID: 0}
+    m_PressedSprite: {fileID: 0}
+    m_SelectedSprite: {fileID: 0}
+    m_DisabledSprite: {fileID: 0}
+  m_AnimationTriggers:
+    m_NormalTrigger: Normal
+    m_HighlightedTrigger: Highlighted
+    m_PressedTrigger: Pressed
+    m_SelectedTrigger: Selected
+    m_DisabledTrigger: Disabled
+  m_Interactable: 1
+  m_TargetGraphic: {fileID: 1165108708}
+  m_OnClick:
+    m_PersistentCalls:
+      m_Calls: []
+--- !u!114 &1165108708
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1165108706}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: -163130852, guid: f62c4e492274a7e47a1861aac6ad1368, type: 3}
+  m_Type: 0
+  m_PreserveAspect: 1
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!114 &1165108709
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1165108706}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 72e0ad7db0050a241bb5807f247b4006, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SpaceAcademyV2.ButtonFx
+  hoverScale: 1.06
+  pressScale: 0.94
+  silent: 0
+--- !u!222 &1165108710
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1165108706}
+  m_CullTransparentMesh: 1
+--- !u!224 &1165108711
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1165108706}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 437868618}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0}
+  m_AnchorMax: {x: 0.5, y: 0}
+  m_AnchoredPosition: {x: -190, y: 70}
+  m_SizeDelta: {x: 330, y: 95}
+  m_Pivot: {x: 0.5, y: 0}
 --- !u!1 &1165480970
 GameObject:
   m_ObjectHideFlags: 0
@@ -18570,7 +18648,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 1165480970}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 1126256287}
+  m_Script: {fileID: 11500000, guid: 72e0ad7db0050a241bb5807f247b4006, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SpaceAcademyV2.ButtonFx
   hoverScale: 1.06
@@ -18585,7 +18663,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 1165480970}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 1661318463}
+  m_Script: {fileID: 11500000, guid: 72e0ad7db0050a241bb5807f247b4006, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SpaceAcademyV2.ButtonFx
   hoverScale: 1.06
@@ -18655,7 +18733,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -131256567, guid: db22f2cebfd5e7b49a42a2d8aeff5cea, type: 3}
+  m_Sprite: {fileID: -131256567, guid: c06cd6fc4b403e9428c37815fe8985fc, type: 3}
   m_Type: 0
   m_PreserveAspect: 1
   m_FillCenter: 1
@@ -18798,7 +18876,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 1179215697}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 1661318463}
+  m_Script: {fileID: 11500000, guid: 72e0ad7db0050a241bb5807f247b4006, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SpaceAcademyV2.ButtonFx
   hoverScale: 1.06
@@ -18871,10 +18949,10 @@ MonoBehaviour:
     m_ColorMultiplier: 1
     m_FadeDuration: 0.1
   m_SpriteState:
-    m_HighlightedSprite: {fileID: -203699253, guid: 3ce156ba6e8ca0146b02edefc1f654f8, type: 3}
-    m_PressedSprite: {fileID: -709678593, guid: 3ce156ba6e8ca0146b02edefc1f654f8, type: 3}
-    m_SelectedSprite: {fileID: -435950277, guid: 3ce156ba6e8ca0146b02edefc1f654f8, type: 3}
-    m_DisabledSprite: {fileID: -1336209259, guid: 3ce156ba6e8ca0146b02edefc1f654f8, type: 3}
+    m_HighlightedSprite: {fileID: -203699253, guid: 985dbdcd6c850b340904bf0e99e276a7, type: 3}
+    m_PressedSprite: {fileID: -709678593, guid: 985dbdcd6c850b340904bf0e99e276a7, type: 3}
+    m_SelectedSprite: {fileID: -435950277, guid: 985dbdcd6c850b340904bf0e99e276a7, type: 3}
+    m_DisabledSprite: {fileID: -1336209259, guid: 985dbdcd6c850b340904bf0e99e276a7, type: 3}
   m_AnimationTriggers:
     m_NormalTrigger: Normal
     m_HighlightedTrigger: Highlighted
@@ -19162,7 +19240,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 1189679009}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 1126256287}
+  m_Script: {fileID: 11500000, guid: 72e0ad7db0050a241bb5807f247b4006, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SpaceAcademyV2.ButtonFx
   hoverScale: 1.06
@@ -19177,7 +19255,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 1189679009}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 1661318463}
+  m_Script: {fileID: 11500000, guid: 72e0ad7db0050a241bb5807f247b4006, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SpaceAcademyV2.ButtonFx
   hoverScale: 1.06
@@ -19247,7 +19325,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -81715831, guid: db22f2cebfd5e7b49a42a2d8aeff5cea, type: 3}
+  m_Sprite: {fileID: -81715831, guid: c06cd6fc4b403e9428c37815fe8985fc, type: 3}
   m_Type: 0
   m_PreserveAspect: 1
   m_FillCenter: 1
@@ -19322,7 +19400,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -1067941752, guid: a9da6e01375c8354db442d3b74c84f5c, type: 3}
+  m_Sprite: {fileID: -1067941752, guid: 9a3eee8d7c00b7c4fa125d8dcf31abed, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -19429,7 +19507,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 624057785, guid: 5c262beed855c674f9af187cb328efa7, type: 3}
+  m_Sprite: {fileID: 624057785, guid: a0d21ac227e93fd4cb14810e9ddf5d47, type: 3}
   m_Type: 0
   m_PreserveAspect: 1
   m_FillCenter: 1
@@ -19523,7 +19601,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 835256879, guid: c9dad548c94d5e94e98f1184b208f047, type: 3}
+  m_Sprite: {fileID: 835256879, guid: 52ad8762683fb9b4bbc680b7ccf6da5c, type: 3}
   m_Type: 0
   m_PreserveAspect: 1
   m_FillCenter: 1
@@ -19598,7 +19676,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -1371699420, guid: 89746842f31fad941b4e7b4a3de68f1f, type: 3}
+  m_Sprite: {fileID: -1371699420, guid: fc653887eb418f345ab42b09a162e469, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -19899,7 +19977,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 5368379, guid: 327e7935097e01949901e2707c4b460c, type: 3}
+  m_Sprite: {fileID: 5368379, guid: 354aebdef4e29ed49856605f758a4a75, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -20031,21 +20109,142 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1273785427}
   m_CullTransparentMesh: 1
---- !u!115 &1275868429
-MonoScript:
+--- !u!1 &1275311211
+GameObject:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_Name: 
-  serializedVersion: 7
-  m_DefaultReferences: {}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1275311216}
+  - component: {fileID: 1275311215}
+  - component: {fileID: 1275311213}
+  - component: {fileID: 1275311212}
+  - component: {fileID: 1275311214}
+  m_Layer: 0
+  m_Name: KeepButton
+  m_TagString: Untagged
   m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1275311212
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1275311211}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4e29b1a8efbd4b44bb3f3716e73f07ff, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Button
+  m_Navigation:
+    m_Mode: 3
+    m_WrapAround: 0
+    m_SelectOnUp: {fileID: 0}
+    m_SelectOnDown: {fileID: 0}
+    m_SelectOnLeft: {fileID: 0}
+    m_SelectOnRight: {fileID: 0}
+  m_Transition: 1
+  m_Colors:
+    m_NormalColor: {r: 1, g: 1, b: 1, a: 1}
+    m_HighlightedColor: {r: 1.12, g: 1.12, b: 1.12, a: 1}
+    m_PressedColor: {r: 0.8, g: 0.8, b: 0.8, a: 1}
+    m_SelectedColor: {r: 1, g: 1, b: 1, a: 1}
+    m_DisabledColor: {r: 0.5, g: 0.5, b: 0.5, a: 0.7}
+    m_ColorMultiplier: 1
+    m_FadeDuration: 0.1
+  m_SpriteState:
+    m_HighlightedSprite: {fileID: 0}
+    m_PressedSprite: {fileID: 0}
+    m_SelectedSprite: {fileID: 0}
+    m_DisabledSprite: {fileID: 0}
+  m_AnimationTriggers:
+    m_NormalTrigger: Normal
+    m_HighlightedTrigger: Highlighted
+    m_PressedTrigger: Pressed
+    m_SelectedTrigger: Selected
+    m_DisabledTrigger: Disabled
+  m_Interactable: 1
+  m_TargetGraphic: {fileID: 1275311213}
+  m_OnClick:
+    m_PersistentCalls:
+      m_Calls: []
+--- !u!114 &1275311213
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1275311211}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: -576061462, guid: f62c4e492274a7e47a1861aac6ad1368, type: 3}
   m_Type: 0
-  m_ExecutionOrder: 0
-  m_ClassName: AcademyMusic
-  m_Namespace: SpaceAcademyV2
-  m_AssemblyName: Assembly-CSharp
+  m_PreserveAspect: 1
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!114 &1275311214
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1275311211}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 72e0ad7db0050a241bb5807f247b4006, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SpaceAcademyV2.ButtonFx
+  hoverScale: 1.06
+  pressScale: 0.94
+  silent: 0
+--- !u!222 &1275311215
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1275311211}
+  m_CullTransparentMesh: 1
+--- !u!224 &1275311216
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1275311211}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 437868618}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0}
+  m_AnchorMax: {x: 0.5, y: 0}
+  m_AnchoredPosition: {x: 190, y: 70}
+  m_SizeDelta: {x: 330, y: 103}
+  m_Pivot: {x: 0.5, y: 0}
 --- !u!1 &1289828098
 GameObject:
   m_ObjectHideFlags: 0
@@ -20452,7 +20651,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -919798624, guid: 25a5fb542acebf94daeece435f285d42, type: 3}
+  m_Sprite: {fileID: -919798624, guid: 92428952fd8241b4bbc8f2bc8b14762d, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -21204,7 +21403,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 5368379, guid: 327e7935097e01949901e2707c4b460c, type: 3}
+  m_Sprite: {fileID: 5368379, guid: 354aebdef4e29ed49856605f758a4a75, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -21241,143 +21440,6 @@ RectTransform:
   m_AnchoredPosition: {x: 9.645162, y: -9.645162}
   m_SizeDelta: {x: 26.709679, y: 26.709679}
   m_Pivot: {x: 0, y: 1}
---- !u!1 &1331185453
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1331185454}
-  - component: {fileID: 1331185456}
-  - component: {fileID: 1331185455}
-  m_Layer: 0
-  m_Name: Label
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!224 &1331185454
-RectTransform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1331185453}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 1707296837}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 0, y: 0}
-  m_Pivot: {x: 0.5, y: 0.5}
---- !u!114 &1331185455
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1331185453}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Unity.TextMeshPro::TMPro.TextMeshProUGUI
-  m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
-  m_RaycastTarget: 0
-  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
-  m_Maskable: 1
-  m_OnCullStateChanged:
-    m_PersistentCalls:
-      m_Calls: []
-  m_text: EQUIP NOW
-  m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_fontSharedMaterials: []
-  m_fontMaterial: {fileID: 0}
-  m_fontMaterials: []
-  m_fontColor32:
-    serializedVersion: 2
-    rgba: 4294967295
-  m_fontColor: {r: 1, g: 1, b: 1, a: 1}
-  m_enableVertexGradient: 0
-  m_colorMode: 3
-  m_fontColorGradient:
-    topLeft: {r: 1, g: 1, b: 1, a: 1}
-    topRight: {r: 1, g: 1, b: 1, a: 1}
-    bottomLeft: {r: 1, g: 1, b: 1, a: 1}
-    bottomRight: {r: 1, g: 1, b: 1, a: 1}
-  m_fontColorGradientPreset: {fileID: 0}
-  m_spriteAsset: {fileID: 0}
-  m_tintAllSprites: 0
-  m_StyleSheet: {fileID: 0}
-  m_TextStyleHashCode: 0
-  m_overrideHtmlColors: 0
-  m_faceColor:
-    serializedVersion: 2
-    rgba: 4294967295
-  m_fontSize: 26
-  m_fontSizeBase: 26
-  m_fontWeight: 400
-  m_enableAutoSizing: 0
-  m_fontSizeMin: 18
-  m_fontSizeMax: 72
-  m_fontStyle: 0
-  m_HorizontalAlignment: 2
-  m_VerticalAlignment: 512
-  m_textAlignment: 65535
-  m_characterSpacing: 0
-  m_characterHorizontalScale: 1
-  m_wordSpacing: 0
-  m_lineSpacing: 0
-  m_lineSpacingMax: 0
-  m_paragraphSpacing: 0
-  m_charWidthMaxAdj: 0
-  m_TextWrappingMode: 1
-  m_wordWrappingRatios: 0.4
-  m_overflowMode: 0
-  m_linkedTextComponent: {fileID: 0}
-  parentLinkedComponent: {fileID: 0}
-  m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
-  m_enableExtraPadding: 0
-  checkPaddingRequired: 0
-  m_isRichText: 1
-  m_EmojiFallbackSupport: 1
-  m_parseCtrlCharacters: 1
-  m_isOrthographic: 1
-  m_isCullingEnabled: 0
-  m_horizontalMapping: 0
-  m_verticalMapping: 0
-  m_uvLineOffset: 0
-  m_geometrySortingOrder: 0
-  m_IsTextObjectScaleStatic: 0
-  m_VertexBufferAutoSizeReduction: 0
-  m_useMaxVisibleDescender: 1
-  m_pageToDisplay: 1
-  m_margin: {x: 0, y: 0, z: 0, w: 0}
-  m_isUsingLegacyAnimationComponent: 0
-  m_isVolumetricText: 0
-  m_hasFontAssetChanged: 0
-  m_baseMaterial: {fileID: 0}
-  m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
---- !u!222 &1331185456
-CanvasRenderer:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1331185453}
-  m_CullTransparentMesh: 1
 --- !u!1 &1336308401
 GameObject:
   m_ObjectHideFlags: 0
@@ -21564,7 +21626,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 1343745387}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 1661318463}
+  m_Script: {fileID: 11500000, guid: 72e0ad7db0050a241bb5807f247b4006, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SpaceAcademyV2.ButtonFx
   hoverScale: 1.06
@@ -21634,7 +21696,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -1206169006, guid: cd6e74619da381f45a72752b1545728d, type: 3}
+  m_Sprite: {fileID: -1206169006, guid: 2f044fd5e8cb5d74ab92f157d4eb9c0b, type: 3}
   m_Type: 0
   m_PreserveAspect: 1
   m_FillCenter: 1
@@ -21661,7 +21723,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 1343745387}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 1126256287}
+  m_Script: {fileID: 11500000, guid: 72e0ad7db0050a241bb5807f247b4006, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SpaceAcademyV2.ButtonFx
   hoverScale: 1.06
@@ -21724,7 +21786,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -2059405435, guid: dc8ce6f9374e743468e945edff40fe7e, type: 3}
+  m_Sprite: {fileID: -2059405435, guid: 5fda7beabd3bc5447aa02a2c6ec04d76, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -22004,7 +22066,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 1378987280}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 1126256287}
+  m_Script: {fileID: 11500000, guid: 72e0ad7db0050a241bb5807f247b4006, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SpaceAcademyV2.ButtonFx
   hoverScale: 1.06
@@ -22038,7 +22100,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -1067941752, guid: a9da6e01375c8354db442d3b74c84f5c, type: 3}
+  m_Sprite: {fileID: -1067941752, guid: 9a3eee8d7c00b7c4fa125d8dcf31abed, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -22459,7 +22521,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 1914665414, guid: 25a5fb542acebf94daeece435f285d42, type: 3}
+  m_Sprite: {fileID: 1914665414, guid: 92428952fd8241b4bbc8f2bc8b14762d, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -22898,7 +22960,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 1116105371, guid: 7784d9c9bc70fd9499fedc1022cccbb4, type: 3}
+  m_Sprite: {fileID: 1116105371, guid: f4013385a0870814496694e788fe88b8, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -23109,7 +23171,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 821911089, guid: dc8ce6f9374e743468e945edff40fe7e, type: 3}
+  m_Sprite: {fileID: 821911089, guid: 2780ce3c413cedc46a74f0cb6a211fa9, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -23184,7 +23246,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -1576199785, guid: dc8ce6f9374e743468e945edff40fe7e, type: 3}
+  m_Sprite: {fileID: -1576199785, guid: 2780ce3c413cedc46a74f0cb6a211fa9, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -23259,7 +23321,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -1147671503, guid: 25a5fb542acebf94daeece435f285d42, type: 3}
+  m_Sprite: {fileID: -1147671503, guid: 92428952fd8241b4bbc8f2bc8b14762d, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -23334,7 +23396,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 20664041, guid: 81333b1ab3ed31f498aeacee98e941dc, type: 3}
+  m_Sprite: {fileID: 20664041, guid: bb4c25ea4de5ca54a8776f1e6d32effb, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -23465,7 +23527,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 627929985, guid: 327e7935097e01949901e2707c4b460c, type: 3}
+  m_Sprite: {fileID: 627929985, guid: 354aebdef4e29ed49856605f758a4a75, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -23560,7 +23622,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 37923431, guid: 11964d6b573db7f429465d5af98dd203, type: 3}
+  m_Sprite: {fileID: 37923431, guid: 03494a4cd3bd5344db601e36aa73031f, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -23810,7 +23872,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!114 &1503579485
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -23840,10 +23902,10 @@ MonoBehaviour:
     m_ColorMultiplier: 1
     m_FadeDuration: 0.1
   m_SpriteState:
-    m_HighlightedSprite: {fileID: -203699253, guid: 3ce156ba6e8ca0146b02edefc1f654f8, type: 3}
-    m_PressedSprite: {fileID: -709678593, guid: 3ce156ba6e8ca0146b02edefc1f654f8, type: 3}
-    m_SelectedSprite: {fileID: -435950277, guid: 3ce156ba6e8ca0146b02edefc1f654f8, type: 3}
-    m_DisabledSprite: {fileID: -1336209259, guid: 3ce156ba6e8ca0146b02edefc1f654f8, type: 3}
+    m_HighlightedSprite: {fileID: -203699253, guid: 985dbdcd6c850b340904bf0e99e276a7, type: 3}
+    m_PressedSprite: {fileID: -709678593, guid: 985dbdcd6c850b340904bf0e99e276a7, type: 3}
+    m_SelectedSprite: {fileID: -435950277, guid: 985dbdcd6c850b340904bf0e99e276a7, type: 3}
+    m_DisabledSprite: {fileID: -1336209259, guid: 985dbdcd6c850b340904bf0e99e276a7, type: 3}
   m_AnimationTriggers:
     m_NormalTrigger: Normal
     m_HighlightedTrigger: Highlighted
@@ -23875,7 +23937,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -435950277, guid: 3ce156ba6e8ca0146b02edefc1f654f8, type: 3}
+  m_Sprite: {fileID: -435950277, guid: 985dbdcd6c850b340904bf0e99e276a7, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -23894,7 +23956,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 1503579484}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 1661318463}
+  m_Script: {fileID: 11500000, guid: 72e0ad7db0050a241bb5807f247b4006, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SpaceAcademyV2.ButtonFx
   hoverScale: 1.06
@@ -23936,7 +23998,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 1503579484}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 1126256287}
+  m_Script: {fileID: 11500000, guid: 72e0ad7db0050a241bb5807f247b4006, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SpaceAcademyV2.ButtonFx
   hoverScale: 1.06
@@ -24117,7 +24179,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -1405040761, guid: c9dad548c94d5e94e98f1184b208f047, type: 3}
+  m_Sprite: {fileID: -1405040761, guid: 52ad8762683fb9b4bbc680b7ccf6da5c, type: 3}
   m_Type: 0
   m_PreserveAspect: 1
   m_FillCenter: 1
@@ -24286,7 +24348,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 5368379, guid: 327e7935097e01949901e2707c4b460c, type: 3}
+  m_Sprite: {fileID: 5368379, guid: 354aebdef4e29ed49856605f758a4a75, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -24655,7 +24717,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -1889620153, guid: dc8ce6f9374e743468e945edff40fe7e, type: 3}
+  m_Sprite: {fileID: -1889620153, guid: 5fda7beabd3bc5447aa02a2c6ec04d76, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -24730,7 +24792,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 1489944023, guid: dc8ce6f9374e743468e945edff40fe7e, type: 3}
+  m_Sprite: {fileID: 1489944023, guid: 2780ce3c413cedc46a74f0cb6a211fa9, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -24805,7 +24867,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -900237954, guid: 89746842f31fad941b4e7b4a3de68f1f, type: 3}
+  m_Sprite: {fileID: -900237954, guid: 1d3daf62d405b7941b1fdba9870ca942, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -24880,7 +24942,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 821911089, guid: dc8ce6f9374e743468e945edff40fe7e, type: 3}
+  m_Sprite: {fileID: 821911089, guid: 5fda7beabd3bc5447aa02a2c6ec04d76, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -24944,7 +25006,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 1590187384}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 181451473}
+  m_Script: {fileID: 11500000, guid: c87759846a1b35f42ba53e44a3da6bc1, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SpaceAcademyV2.StarField
   count: 55
@@ -25093,7 +25155,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 131316959, guid: 25a5fb542acebf94daeece435f285d42, type: 3}
+  m_Sprite: {fileID: 131316959, guid: 92428952fd8241b4bbc8f2bc8b14762d, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -25373,7 +25435,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 1618893167}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 1126256287}
+  m_Script: {fileID: 11500000, guid: 72e0ad7db0050a241bb5807f247b4006, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SpaceAcademyV2.ButtonFx
   hoverScale: 1.06
@@ -25407,7 +25469,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -1067941752, guid: a9da6e01375c8354db442d3b74c84f5c, type: 3}
+  m_Sprite: {fileID: -1067941752, guid: 9a3eee8d7c00b7c4fa125d8dcf31abed, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -25636,7 +25698,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 5368379, guid: 327e7935097e01949901e2707c4b460c, type: 3}
+  m_Sprite: {fileID: 5368379, guid: 354aebdef4e29ed49856605f758a4a75, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -26202,9 +26264,9 @@ MonoBehaviour:
   - {fileID: 952512056}
   - {fileID: 1035612203}
   - {fileID: 672597841}
-  chipOpen: {fileID: -1067941752, guid: a9da6e01375c8354db442d3b74c84f5c, type: 3}
-  chipDone: {fileID: -695982038, guid: a9da6e01375c8354db442d3b74c84f5c, type: 3}
-  chipLockedSprite: {fileID: -1968590148, guid: a9da6e01375c8354db442d3b74c84f5c, type: 3}
+  chipOpen: {fileID: -1067941752, guid: 9a3eee8d7c00b7c4fa125d8dcf31abed, type: 3}
+  chipDone: {fileID: -695982038, guid: 9a3eee8d7c00b7c4fa125d8dcf31abed, type: 3}
+  chipLockedSprite: {fileID: -1968590148, guid: 9a3eee8d7c00b7c4fa125d8dcf31abed, type: 3}
   artCartA: {fileID: 267272477}
   artCartB: {fileID: 1441695545}
   artRamp: {fileID: 969804012}
@@ -26216,26 +26278,26 @@ MonoBehaviour:
   trackImage: {fileID: 925956886}
   groundImage: {fileID: 401387672}
   badgeSprites:
-  - {fileID: 2146549624, guid: 81333b1ab3ed31f498aeacee98e941dc, type: 3}
-  - {fileID: -2084060678, guid: 81333b1ab3ed31f498aeacee98e941dc, type: 3}
-  - {fileID: -44137062, guid: 81333b1ab3ed31f498aeacee98e941dc, type: 3}
-  - {fileID: 1866540785, guid: 81333b1ab3ed31f498aeacee98e941dc, type: 3}
-  - {fileID: 357726309, guid: 81333b1ab3ed31f498aeacee98e941dc, type: 3}
-  - {fileID: -394821639, guid: 81333b1ab3ed31f498aeacee98e941dc, type: 3}
-  - {fileID: -825324288, guid: 81333b1ab3ed31f498aeacee98e941dc, type: 3}
-  - {fileID: -230089733, guid: 81333b1ab3ed31f498aeacee98e941dc, type: 3}
+  - {fileID: 2146549624, guid: bb4c25ea4de5ca54a8776f1e6d32effb, type: 3}
+  - {fileID: -2084060678, guid: bb4c25ea4de5ca54a8776f1e6d32effb, type: 3}
+  - {fileID: -44137062, guid: bb4c25ea4de5ca54a8776f1e6d32effb, type: 3}
+  - {fileID: 1866540785, guid: bb4c25ea4de5ca54a8776f1e6d32effb, type: 3}
+  - {fileID: 357726309, guid: bb4c25ea4de5ca54a8776f1e6d32effb, type: 3}
+  - {fileID: -394821639, guid: bb4c25ea4de5ca54a8776f1e6d32effb, type: 3}
+  - {fileID: -825324288, guid: bb4c25ea4de5ca54a8776f1e6d32effb, type: 3}
+  - {fileID: -230089733, guid: bb4c25ea4de5ca54a8776f1e6d32effb, type: 3}
   trackSprites:
-  - {fileID: 20664041, guid: 81333b1ab3ed31f498aeacee98e941dc, type: 3}
-  - {fileID: -1969266237, guid: 81333b1ab3ed31f498aeacee98e941dc, type: 3}
+  - {fileID: 20664041, guid: bb4c25ea4de5ca54a8776f1e6d32effb, type: 3}
+  - {fileID: -1969266237, guid: bb4c25ea4de5ca54a8776f1e6d32effb, type: 3}
   - {fileID: 0}
   - {fileID: 0}
-  - {fileID: 965427632, guid: 81333b1ab3ed31f498aeacee98e941dc, type: 3}
-  - {fileID: -1049390507, guid: 81333b1ab3ed31f498aeacee98e941dc, type: 3}
-  - {fileID: -631713617, guid: 81333b1ab3ed31f498aeacee98e941dc, type: 3}
-  - {fileID: 203173591, guid: 81333b1ab3ed31f498aeacee98e941dc, type: 3}
+  - {fileID: 965427632, guid: bb4c25ea4de5ca54a8776f1e6d32effb, type: 3}
+  - {fileID: -1049390507, guid: bb4c25ea4de5ca54a8776f1e6d32effb, type: 3}
+  - {fileID: -631713617, guid: bb4c25ea4de5ca54a8776f1e6d32effb, type: 3}
+  - {fileID: 203173591, guid: bb4c25ea4de5ca54a8776f1e6d32effb, type: 3}
   asteroidSprites:
-  - {fileID: -690168050, guid: 81333b1ab3ed31f498aeacee98e941dc, type: 3}
-  - {fileID: -841646569, guid: 81333b1ab3ed31f498aeacee98e941dc, type: 3}
+  - {fileID: -690168050, guid: bb4c25ea4de5ca54a8776f1e6d32effb, type: 3}
+  - {fileID: -841646569, guid: bb4c25ea4de5ca54a8776f1e6d32effb, type: 3}
   hideInGround:
   - {fileID: 507744313}
   - {fileID: 772034549}
@@ -26261,21 +26323,6 @@ CanvasGroup:
   m_Interactable: 1
   m_BlocksRaycasts: 1
   m_IgnoreParentGroups: 0
---- !u!115 &1661318463
-MonoScript:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_Name: 
-  serializedVersion: 7
-  m_DefaultReferences: {}
-  m_Icon: {fileID: 0}
-  m_Type: 0
-  m_ExecutionOrder: 0
-  m_ClassName: ButtonFx
-  m_Namespace: SpaceAcademyV2
-  m_AssemblyName: Assembly-CSharp
 --- !u!1 &1676477965
 GameObject:
   m_ObjectHideFlags: 0
@@ -26389,7 +26436,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 627929985, guid: 327e7935097e01949901e2707c4b460c, type: 3}
+  m_Sprite: {fileID: 627929985, guid: 354aebdef4e29ed49856605f758a4a75, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -26531,7 +26578,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -1067941752, guid: a9da6e01375c8354db442d3b74c84f5c, type: 3}
+  m_Sprite: {fileID: -1067941752, guid: 9a3eee8d7c00b7c4fa125d8dcf31abed, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -26558,7 +26605,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 1682505766}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 1126256287}
+  m_Script: {fileID: 11500000, guid: 72e0ad7db0050a241bb5807f247b4006, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SpaceAcademyV2.ButtonFx
   hoverScale: 1.06
@@ -26621,7 +26668,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -1067941752, guid: a9da6e01375c8354db442d3b74c84f5c, type: 3}
+  m_Sprite: {fileID: -1067941752, guid: 9a3eee8d7c00b7c4fa125d8dcf31abed, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -26701,7 +26748,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 1705876869}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 1661318463}
+  m_Script: {fileID: 11500000, guid: 72e0ad7db0050a241bb5807f247b4006, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SpaceAcademyV2.ButtonFx
   hoverScale: 1.06
@@ -26736,10 +26783,10 @@ MonoBehaviour:
     m_ColorMultiplier: 1
     m_FadeDuration: 0.1
   m_SpriteState:
-    m_HighlightedSprite: {fileID: -203699253, guid: 3ce156ba6e8ca0146b02edefc1f654f8, type: 3}
-    m_PressedSprite: {fileID: -709678593, guid: 3ce156ba6e8ca0146b02edefc1f654f8, type: 3}
-    m_SelectedSprite: {fileID: -435950277, guid: 3ce156ba6e8ca0146b02edefc1f654f8, type: 3}
-    m_DisabledSprite: {fileID: -1336209259, guid: 3ce156ba6e8ca0146b02edefc1f654f8, type: 3}
+    m_HighlightedSprite: {fileID: -203699253, guid: 985dbdcd6c850b340904bf0e99e276a7, type: 3}
+    m_PressedSprite: {fileID: -709678593, guid: 985dbdcd6c850b340904bf0e99e276a7, type: 3}
+    m_SelectedSprite: {fileID: -435950277, guid: 985dbdcd6c850b340904bf0e99e276a7, type: 3}
+    m_DisabledSprite: {fileID: -1336209259, guid: 985dbdcd6c850b340904bf0e99e276a7, type: 3}
   m_AnimationTriggers:
     m_NormalTrigger: Normal
     m_HighlightedTrigger: Highlighted
@@ -26771,7 +26818,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -435950277, guid: 3ce156ba6e8ca0146b02edefc1f654f8, type: 3}
+  m_Sprite: {fileID: -435950277, guid: 985dbdcd6c850b340904bf0e99e276a7, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -26820,14 +26867,13 @@ RectTransform:
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
-  m_Children:
-  - {fileID: 1331185454}
+  m_Children: []
   m_Father: {fileID: 547426106}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0}
   m_AnchorMax: {x: 0.5, y: 0}
   m_AnchoredPosition: {x: -135, y: 36}
-  m_SizeDelta: {x: 240, y: 64}
+  m_SizeDelta: {x: 250, y: 67}
   m_Pivot: {x: 0.5, y: 0}
 --- !u!114 &1707296838
 MonoBehaviour:
@@ -26838,7 +26884,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 1707296836}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 1116743520}
+  m_Script: {fileID: 11500000, guid: 72e0ad7db0050a241bb5807f247b4006, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SpaceAcademyV2.ButtonFx
   hoverScale: 1.06
@@ -26866,10 +26912,10 @@ MonoBehaviour:
   m_Transition: 1
   m_Colors:
     m_NormalColor: {r: 1, g: 1, b: 1, a: 1}
-    m_HighlightedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
-    m_PressedColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 1}
-    m_SelectedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
-    m_DisabledColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 0.5019608}
+    m_HighlightedColor: {r: 1.12, g: 1.12, b: 1.12, a: 1}
+    m_PressedColor: {r: 0.8, g: 0.8, b: 0.8, a: 1}
+    m_SelectedColor: {r: 1, g: 1, b: 1, a: 1}
+    m_DisabledColor: {r: 0.5, g: 0.5, b: 0.5, a: 0.7}
     m_ColorMultiplier: 1
     m_FadeDuration: 0.1
   m_SpriteState:
@@ -26901,16 +26947,16 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 0.2, g: 0.75, b: 0.4, a: 1}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 0}
-  m_Type: 1
-  m_PreserveAspect: 0
+  m_Sprite: {fileID: -685041759, guid: f62c4e492274a7e47a1861aac6ad1368, type: 3}
+  m_Type: 0
+  m_PreserveAspect: 1
   m_FillCenter: 1
   m_FillMethod: 4
   m_FillAmount: 1
@@ -27019,7 +27065,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -1889620153, guid: dc8ce6f9374e743468e945edff40fe7e, type: 3}
+  m_Sprite: {fileID: -1889620153, guid: 2780ce3c413cedc46a74f0cb6a211fa9, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -27094,7 +27140,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 260892870, guid: d8578cdec8d50984da9d64025d7b55c4, type: 3}
+  m_Sprite: {fileID: 260892870, guid: 28f999073f0376b47b2e5fabf476a5ce, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -27169,7 +27215,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -691353753, guid: dc8ce6f9374e743468e945edff40fe7e, type: 3}
+  m_Sprite: {fileID: -691353753, guid: 2780ce3c413cedc46a74f0cb6a211fa9, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -27346,7 +27392,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 1752353196}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 1661318463}
+  m_Script: {fileID: 11500000, guid: 72e0ad7db0050a241bb5807f247b4006, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SpaceAcademyV2.ButtonFx
   hoverScale: 1.06
@@ -27380,7 +27426,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 531720483, guid: cd6e74619da381f45a72752b1545728d, type: 3}
+  m_Sprite: {fileID: 531720483, guid: 2f044fd5e8cb5d74ab92f157d4eb9c0b, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -27491,7 +27537,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -220903568, guid: c9dad548c94d5e94e98f1184b208f047, type: 3}
+  m_Sprite: {fileID: -220903568, guid: 52ad8762683fb9b4bbc680b7ccf6da5c, type: 3}
   m_Type: 0
   m_PreserveAspect: 1
   m_FillCenter: 1
@@ -27554,7 +27600,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 1756601106}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 181451473}
+  m_Script: {fileID: 11500000, guid: c87759846a1b35f42ba53e44a3da6bc1, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SpaceAcademyV2.StarField
   count: 90
@@ -27821,13 +27867,13 @@ MonoBehaviour:
   - {fileID: 638592468}
   - {fileID: 1752353200}
   tabActive:
-  - {fileID: -1525999062, guid: cd6e74619da381f45a72752b1545728d, type: 3}
-  - {fileID: 626973568, guid: cd6e74619da381f45a72752b1545728d, type: 3}
-  - {fileID: 578830432, guid: cd6e74619da381f45a72752b1545728d, type: 3}
+  - {fileID: -1525999062, guid: 2f044fd5e8cb5d74ab92f157d4eb9c0b, type: 3}
+  - {fileID: 626973568, guid: 2f044fd5e8cb5d74ab92f157d4eb9c0b, type: 3}
+  - {fileID: 578830432, guid: 2f044fd5e8cb5d74ab92f157d4eb9c0b, type: 3}
   tabInactive:
-  - {fileID: 1491866017, guid: cd6e74619da381f45a72752b1545728d, type: 3}
-  - {fileID: -70595619, guid: cd6e74619da381f45a72752b1545728d, type: 3}
-  - {fileID: 531720483, guid: cd6e74619da381f45a72752b1545728d, type: 3}
+  - {fileID: 1491866017, guid: 2f044fd5e8cb5d74ab92f157d4eb9c0b, type: 3}
+  - {fileID: -70595619, guid: 2f044fd5e8cb5d74ab92f157d4eb9c0b, type: 3}
+  - {fileID: 531720483, guid: 2f044fd5e8cb5d74ab92f157d4eb9c0b, type: 3}
   mentor: {fileID: 460733132}
   challenge: {fileID: 1658077187}
   experiment: {fileID: 816883586}
@@ -27846,10 +27892,10 @@ MonoBehaviour:
   - {fileID: 1797762262}
   - {fileID: 1482513441}
   - {fileID: 1681503678}
-  checkSprite: {fileID: 1116105371, guid: 7784d9c9bc70fd9499fedc1022cccbb4, type: 3}
-  crossSprite: {fileID: 863979807, guid: 7784d9c9bc70fd9499fedc1022cccbb4, type: 3}
-  starFull: {fileID: 911816262, guid: 327e7935097e01949901e2707c4b460c, type: 3}
-  starEmpty: {fileID: 627929985, guid: 327e7935097e01949901e2707c4b460c, type: 3}
+  checkSprite: {fileID: 1116105371, guid: f4013385a0870814496694e788fe88b8, type: 3}
+  crossSprite: {fileID: 863979807, guid: f4013385a0870814496694e788fe88b8, type: 3}
+  starFull: {fileID: 911816262, guid: 354aebdef4e29ed49856605f758a4a75, type: 3}
+  starEmpty: {fileID: 627929985, guid: 354aebdef4e29ed49856605f758a4a75, type: 3}
   popupNext: {fileID: 1028654255}
   popupRetry: {fileID: 1843122765}
   popupReview: {fileID: 160678378}
@@ -27860,7 +27906,14 @@ MonoBehaviour:
   certGroup: {fileID: 437868619}
   certPanel: {fileID: 276137384}
   certText: {fileID: 1925541552}
-  certClose: {fileID: 1503579485}
+  certClose: {fileID: 1275311212}
+  certMenu: {fileID: 1165108707}
+  certOpen: {fileID: 1778201233}
+  nextSprite: {fileID: -1777952728, guid: f62c4e492274a7e47a1861aac6ad1368, type: 3}
+  graduateSprite: {fileID: -1343568229, guid: f62c4e492274a7e47a1861aac6ad1368, type: 3}
+  nextSize: {x: 200, y: 67}
+  graduateSize: {x: 215, y: 74}
+  graduateNext: 0
 --- !u!4 &1772553884
 Transform:
   m_ObjectHideFlags: 0
@@ -27918,6 +27971,142 @@ RectTransform:
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 1100, y: 655}
   m_Pivot: {x: 0, y: 0}
+--- !u!1 &1778201232
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1778201237}
+  - component: {fileID: 1778201236}
+  - component: {fileID: 1778201234}
+  - component: {fileID: 1778201233}
+  - component: {fileID: 1778201235}
+  m_Layer: 0
+  m_Name: CertButton
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 0
+--- !u!114 &1778201233
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1778201232}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4e29b1a8efbd4b44bb3f3716e73f07ff, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Button
+  m_Navigation:
+    m_Mode: 3
+    m_WrapAround: 0
+    m_SelectOnUp: {fileID: 0}
+    m_SelectOnDown: {fileID: 0}
+    m_SelectOnLeft: {fileID: 0}
+    m_SelectOnRight: {fileID: 0}
+  m_Transition: 1
+  m_Colors:
+    m_NormalColor: {r: 1, g: 1, b: 1, a: 1}
+    m_HighlightedColor: {r: 1.12, g: 1.12, b: 1.12, a: 1}
+    m_PressedColor: {r: 0.8, g: 0.8, b: 0.8, a: 1}
+    m_SelectedColor: {r: 1, g: 1, b: 1, a: 1}
+    m_DisabledColor: {r: 0.5, g: 0.5, b: 0.5, a: 0.7}
+    m_ColorMultiplier: 1
+    m_FadeDuration: 0.1
+  m_SpriteState:
+    m_HighlightedSprite: {fileID: 0}
+    m_PressedSprite: {fileID: 0}
+    m_SelectedSprite: {fileID: 0}
+    m_DisabledSprite: {fileID: 0}
+  m_AnimationTriggers:
+    m_NormalTrigger: Normal
+    m_HighlightedTrigger: Highlighted
+    m_PressedTrigger: Pressed
+    m_SelectedTrigger: Selected
+    m_DisabledTrigger: Disabled
+  m_Interactable: 1
+  m_TargetGraphic: {fileID: 1778201234}
+  m_OnClick:
+    m_PersistentCalls:
+      m_Calls: []
+--- !u!114 &1778201234
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1778201232}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 1970540467, guid: f62c4e492274a7e47a1861aac6ad1368, type: 3}
+  m_Type: 0
+  m_PreserveAspect: 1
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!114 &1778201235
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1778201232}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 72e0ad7db0050a241bb5807f247b4006, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SpaceAcademyV2.ButtonFx
+  hoverScale: 1.06
+  pressScale: 0.94
+  silent: 0
+--- !u!222 &1778201236
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1778201232}
+  m_CullTransparentMesh: 1
+--- !u!224 &1778201237
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1778201232}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 794519165}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 1, y: 1}
+  m_AnchorMax: {x: 1, y: 1}
+  m_AnchoredPosition: {x: -310, y: -102}
+  m_SizeDelta: {x: 260, y: 63}
+  m_Pivot: {x: 1, y: 1}
 --- !u!1 &1783892526
 GameObject:
   m_ObjectHideFlags: 0
@@ -27975,7 +28164,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -517364013, guid: dc8ce6f9374e743468e945edff40fe7e, type: 3}
+  m_Sprite: {fileID: -517364013, guid: 2780ce3c413cedc46a74f0cb6a211fa9, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -28041,7 +28230,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 1791668396}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 1661318463}
+  m_Script: {fileID: 11500000, guid: 72e0ad7db0050a241bb5807f247b4006, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SpaceAcademyV2.ButtonFx
   hoverScale: 1.06
@@ -28075,7 +28264,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -1525999062, guid: cd6e74619da381f45a72752b1545728d, type: 3}
+  m_Sprite: {fileID: -1525999062, guid: 2f044fd5e8cb5d74ab92f157d4eb9c0b, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -28167,7 +28356,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 627929985, guid: 327e7935097e01949901e2707c4b460c, type: 3}
+  m_Sprite: {fileID: 627929985, guid: 354aebdef4e29ed49856605f758a4a75, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -28252,7 +28441,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 1798418864}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 1661318463}
+  m_Script: {fileID: 11500000, guid: 72e0ad7db0050a241bb5807f247b4006, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SpaceAcademyV2.ButtonFx
   hoverScale: 1.06
@@ -28287,10 +28476,10 @@ MonoBehaviour:
     m_ColorMultiplier: 1
     m_FadeDuration: 0.1
   m_SpriteState:
-    m_HighlightedSprite: {fileID: -501998594, guid: 3ce156ba6e8ca0146b02edefc1f654f8, type: 3}
-    m_PressedSprite: {fileID: 672409076, guid: 3ce156ba6e8ca0146b02edefc1f654f8, type: 3}
-    m_SelectedSprite: {fileID: 1998646519, guid: 3ce156ba6e8ca0146b02edefc1f654f8, type: 3}
-    m_DisabledSprite: {fileID: -857056267, guid: 3ce156ba6e8ca0146b02edefc1f654f8, type: 3}
+    m_HighlightedSprite: {fileID: -501998594, guid: 985dbdcd6c850b340904bf0e99e276a7, type: 3}
+    m_PressedSprite: {fileID: 672409076, guid: 985dbdcd6c850b340904bf0e99e276a7, type: 3}
+    m_SelectedSprite: {fileID: 1998646519, guid: 985dbdcd6c850b340904bf0e99e276a7, type: 3}
+    m_DisabledSprite: {fileID: -857056267, guid: 985dbdcd6c850b340904bf0e99e276a7, type: 3}
   m_AnimationTriggers:
     m_NormalTrigger: Normal
     m_HighlightedTrigger: Highlighted
@@ -28322,7 +28511,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 1998646519, guid: 3ce156ba6e8ca0146b02edefc1f654f8, type: 3}
+  m_Sprite: {fileID: 1998646519, guid: 985dbdcd6c850b340904bf0e99e276a7, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -28640,14 +28829,14 @@ MonoBehaviour:
   m_GameObject: {fileID: 1824033227}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 1275868429}
+  m_Script: {fileID: 11500000, guid: 709c3f575bccfcd4288dec52c5bdc7da, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SpaceAcademyV2.AcademyMusic
   toggleButton: {fileID: 1179215702}
   toggleLabel: {fileID: 0}
   toggleIcon: {fileID: 1220637259}
-  soundOnSprite: {fileID: 624057785, guid: 5c262beed855c674f9af187cb328efa7, type: 3}
-  soundOffSprite: {fileID: 2120360807, guid: 5c262beed855c674f9af187cb328efa7, type: 3}
+  soundOnSprite: {fileID: 624057785, guid: a0d21ac227e93fd4cb14810e9ddf5d47, type: 3}
+  soundOffSprite: {fileID: 2120360807, guid: a0d21ac227e93fd4cb14810e9ddf5d47, type: 3}
   musicVolume: 0.16
 --- !u!4 &1824033229
 Transform:
@@ -28721,7 +28910,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -691353753, guid: dc8ce6f9374e743468e945edff40fe7e, type: 3}
+  m_Sprite: {fileID: -691353753, guid: 5fda7beabd3bc5447aa02a2c6ec04d76, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -28778,20 +28967,20 @@ MonoBehaviour:
     m_SelectOnDown: {fileID: 0}
     m_SelectOnLeft: {fileID: 0}
     m_SelectOnRight: {fileID: 0}
-  m_Transition: 2
+  m_Transition: 1
   m_Colors:
     m_NormalColor: {r: 1, g: 1, b: 1, a: 1}
-    m_HighlightedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
-    m_PressedColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 1}
-    m_SelectedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
-    m_DisabledColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 0.5019608}
+    m_HighlightedColor: {r: 1.12, g: 1.12, b: 1.12, a: 1}
+    m_PressedColor: {r: 0.8, g: 0.8, b: 0.8, a: 1}
+    m_SelectedColor: {r: 1, g: 1, b: 1, a: 1}
+    m_DisabledColor: {r: 0.5, g: 0.5, b: 0.5, a: 0.7}
     m_ColorMultiplier: 1
     m_FadeDuration: 0.1
   m_SpriteState:
-    m_HighlightedSprite: {fileID: -1868854924, guid: 3ce156ba6e8ca0146b02edefc1f654f8, type: 3}
-    m_PressedSprite: {fileID: 1210071796, guid: 3ce156ba6e8ca0146b02edefc1f654f8, type: 3}
-    m_SelectedSprite: {fileID: 240162608, guid: 3ce156ba6e8ca0146b02edefc1f654f8, type: 3}
-    m_DisabledSprite: {fileID: -152123547, guid: 3ce156ba6e8ca0146b02edefc1f654f8, type: 3}
+    m_HighlightedSprite: {fileID: 0}
+    m_PressedSprite: {fileID: 0}
+    m_SelectedSprite: {fileID: 0}
+    m_DisabledSprite: {fileID: 0}
   m_AnimationTriggers:
     m_NormalTrigger: Normal
     m_HighlightedTrigger: Highlighted
@@ -28823,9 +29012,9 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 240162608, guid: 3ce156ba6e8ca0146b02edefc1f654f8, type: 3}
+  m_Sprite: {fileID: 1527638828, guid: f62c4e492274a7e47a1861aac6ad1368, type: 3}
   m_Type: 0
-  m_PreserveAspect: 0
+  m_PreserveAspect: 1
   m_FillCenter: 1
   m_FillMethod: 4
   m_FillAmount: 1
@@ -28842,7 +29031,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 1843122764}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 1661318463}
+  m_Script: {fileID: 11500000, guid: 72e0ad7db0050a241bb5807f247b4006, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SpaceAcademyV2.ButtonFx
   hoverScale: 1.06
@@ -28872,8 +29061,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 246, y: -344}
-  m_SizeDelta: {x: 169, y: 64}
+  m_AnchoredPosition: {x: 340, y: -351}
+  m_SizeDelta: {x: 190, y: 49}
   m_Pivot: {x: 0, y: 1}
 --- !u!1 &1845554313
 GameObject:
@@ -29194,143 +29383,6 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1849164584}
   m_CullTransparentMesh: 1
---- !u!1 &1858637605
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1858637606}
-  - component: {fileID: 1858637608}
-  - component: {fileID: 1858637607}
-  m_Layer: 0
-  m_Name: Label
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!224 &1858637606
-RectTransform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1858637605}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 107119653}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 0, y: 0}
-  m_Pivot: {x: 0.5, y: 0.5}
---- !u!114 &1858637607
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1858637605}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Unity.TextMeshPro::TMPro.TextMeshProUGUI
-  m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
-  m_RaycastTarget: 0
-  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
-  m_Maskable: 1
-  m_OnCullStateChanged:
-    m_PersistentCalls:
-      m_Calls: []
-  m_text: CONTINUE
-  m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_fontSharedMaterials: []
-  m_fontMaterial: {fileID: 0}
-  m_fontMaterials: []
-  m_fontColor32:
-    serializedVersion: 2
-    rgba: 4294967295
-  m_fontColor: {r: 1, g: 1, b: 1, a: 1}
-  m_enableVertexGradient: 0
-  m_colorMode: 3
-  m_fontColorGradient:
-    topLeft: {r: 1, g: 1, b: 1, a: 1}
-    topRight: {r: 1, g: 1, b: 1, a: 1}
-    bottomLeft: {r: 1, g: 1, b: 1, a: 1}
-    bottomRight: {r: 1, g: 1, b: 1, a: 1}
-  m_fontColorGradientPreset: {fileID: 0}
-  m_spriteAsset: {fileID: 0}
-  m_tintAllSprites: 0
-  m_StyleSheet: {fileID: 0}
-  m_TextStyleHashCode: 0
-  m_overrideHtmlColors: 0
-  m_faceColor:
-    serializedVersion: 2
-    rgba: 4294967295
-  m_fontSize: 26
-  m_fontSizeBase: 26
-  m_fontWeight: 400
-  m_enableAutoSizing: 0
-  m_fontSizeMin: 18
-  m_fontSizeMax: 72
-  m_fontStyle: 0
-  m_HorizontalAlignment: 2
-  m_VerticalAlignment: 512
-  m_textAlignment: 65535
-  m_characterSpacing: 0
-  m_characterHorizontalScale: 1
-  m_wordSpacing: 0
-  m_lineSpacing: 0
-  m_lineSpacingMax: 0
-  m_paragraphSpacing: 0
-  m_charWidthMaxAdj: 0
-  m_TextWrappingMode: 1
-  m_wordWrappingRatios: 0.4
-  m_overflowMode: 0
-  m_linkedTextComponent: {fileID: 0}
-  parentLinkedComponent: {fileID: 0}
-  m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
-  m_enableExtraPadding: 0
-  checkPaddingRequired: 0
-  m_isRichText: 1
-  m_EmojiFallbackSupport: 1
-  m_parseCtrlCharacters: 1
-  m_isOrthographic: 1
-  m_isCullingEnabled: 0
-  m_horizontalMapping: 0
-  m_verticalMapping: 0
-  m_uvLineOffset: 0
-  m_geometrySortingOrder: 0
-  m_IsTextObjectScaleStatic: 0
-  m_VertexBufferAutoSizeReduction: 0
-  m_useMaxVisibleDescender: 1
-  m_pageToDisplay: 1
-  m_margin: {x: 0, y: 0, z: 0, w: 0}
-  m_isUsingLegacyAnimationComponent: 0
-  m_isVolumetricText: 0
-  m_hasFontAssetChanged: 0
-  m_baseMaterial: {fileID: 0}
-  m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
---- !u!222 &1858637608
-CanvasRenderer:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1858637605}
-  m_CullTransparentMesh: 1
 --- !u!1 &1859151574
 GameObject:
   m_ObjectHideFlags: 0
@@ -29600,7 +29652,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 1283826569, guid: 25a5fb542acebf94daeece435f285d42, type: 3}
+  m_Sprite: {fileID: 1283826569, guid: 92428952fd8241b4bbc8f2bc8b14762d, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -29675,7 +29727,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -1783799404, guid: 11964d6b573db7f429465d5af98dd203, type: 3}
+  m_Sprite: {fileID: -1783799404, guid: 03494a4cd3bd5344db601e36aa73031f, type: 3}
   m_Type: 0
   m_PreserveAspect: 1
   m_FillCenter: 1
@@ -29741,7 +29793,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 1879176721}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 1661318463}
+  m_Script: {fileID: 11500000, guid: 72e0ad7db0050a241bb5807f247b4006, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SpaceAcademyV2.ButtonFx
   hoverScale: 1.06
@@ -29776,10 +29828,10 @@ MonoBehaviour:
     m_ColorMultiplier: 1
     m_FadeDuration: 0.1
   m_SpriteState:
-    m_HighlightedSprite: {fileID: -1868854924, guid: 3ce156ba6e8ca0146b02edefc1f654f8, type: 3}
-    m_PressedSprite: {fileID: 1210071796, guid: 3ce156ba6e8ca0146b02edefc1f654f8, type: 3}
-    m_SelectedSprite: {fileID: 240162608, guid: 3ce156ba6e8ca0146b02edefc1f654f8, type: 3}
-    m_DisabledSprite: {fileID: -152123547, guid: 3ce156ba6e8ca0146b02edefc1f654f8, type: 3}
+    m_HighlightedSprite: {fileID: -1868854924, guid: 985dbdcd6c850b340904bf0e99e276a7, type: 3}
+    m_PressedSprite: {fileID: 1210071796, guid: 985dbdcd6c850b340904bf0e99e276a7, type: 3}
+    m_SelectedSprite: {fileID: 240162608, guid: 985dbdcd6c850b340904bf0e99e276a7, type: 3}
+    m_DisabledSprite: {fileID: -152123547, guid: 985dbdcd6c850b340904bf0e99e276a7, type: 3}
   m_AnimationTriggers:
     m_NormalTrigger: Normal
     m_HighlightedTrigger: Highlighted
@@ -29811,7 +29863,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 240162608, guid: 3ce156ba6e8ca0146b02edefc1f654f8, type: 3}
+  m_Sprite: {fileID: 240162608, guid: 985dbdcd6c850b340904bf0e99e276a7, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -29961,7 +30013,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -1371699420, guid: 89746842f31fad941b4e7b4a3de68f1f, type: 3}
+  m_Sprite: {fileID: -1371699420, guid: 1d3daf62d405b7941b1fdba9870ca942, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -30173,7 +30225,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -949391626, guid: 89746842f31fad941b4e7b4a3de68f1f, type: 3}
+  m_Sprite: {fileID: -949391626, guid: fc653887eb418f345ab42b09a162e469, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -30236,7 +30288,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 1924856900}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 206721846}
+  m_Script: {fileID: 11500000, guid: a500dd2106cd65b4a8c634dd8947c0cf, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SpaceAcademyV2.SkinManager
   manager: {fileID: 1772553883}
@@ -30246,10 +30298,10 @@ MonoBehaviour:
   skins:
   - title: STANDARD
     unlockXP: 0
-    body: {fileID: 1349187396, guid: 40746dbb6d99006479ba557d2770ef4e, type: 3}
-    nose: {fileID: 1629352324, guid: 40746dbb6d99006479ba557d2770ef4e, type: 3}
-    finL: {fileID: 1875128997, guid: 40746dbb6d99006479ba557d2770ef4e, type: 3}
-    finR: {fileID: 151178599, guid: 40746dbb6d99006479ba557d2770ef4e, type: 3}
+    body: {fileID: 1349187396, guid: 5a19462d3e94d6b4f854cab960c44da3, type: 3}
+    nose: {fileID: 1629352324, guid: 5a19462d3e94d6b4f854cab960c44da3, type: 3}
+    finL: {fileID: 1875128997, guid: 5a19462d3e94d6b4f854cab960c44da3, type: 3}
+    finR: {fileID: 151178599, guid: 5a19462d3e94d6b4f854cab960c44da3, type: 3}
     bodyOpaque:
       serializedVersion: 2
       x: 32
@@ -30265,25 +30317,25 @@ MonoBehaviour:
     bodyDx: 0
     noseDx: 0
     flameSmall:
-    - {fileID: -313293716, guid: d8578cdec8d50984da9d64025d7b55c4, type: 3}
-    - {fileID: -751861471, guid: d8578cdec8d50984da9d64025d7b55c4, type: 3}
-    - {fileID: -204548685, guid: d8578cdec8d50984da9d64025d7b55c4, type: 3}
-    - {fileID: -1002253246, guid: d8578cdec8d50984da9d64025d7b55c4, type: 3}
-    - {fileID: 228768129, guid: d8578cdec8d50984da9d64025d7b55c4, type: 3}
-    - {fileID: 1819884981, guid: d8578cdec8d50984da9d64025d7b55c4, type: 3}
+    - {fileID: -313293716, guid: 28f999073f0376b47b2e5fabf476a5ce, type: 3}
+    - {fileID: -751861471, guid: 28f999073f0376b47b2e5fabf476a5ce, type: 3}
+    - {fileID: -204548685, guid: 28f999073f0376b47b2e5fabf476a5ce, type: 3}
+    - {fileID: -1002253246, guid: 28f999073f0376b47b2e5fabf476a5ce, type: 3}
+    - {fileID: 228768129, guid: 28f999073f0376b47b2e5fabf476a5ce, type: 3}
+    - {fileID: 1819884981, guid: 28f999073f0376b47b2e5fabf476a5ce, type: 3}
     flameBig:
-    - {fileID: 724774383, guid: d8578cdec8d50984da9d64025d7b55c4, type: 3}
-    - {fileID: -695692160, guid: d8578cdec8d50984da9d64025d7b55c4, type: 3}
-    - {fileID: 1976253830, guid: d8578cdec8d50984da9d64025d7b55c4, type: 3}
-    - {fileID: 1302386223, guid: d8578cdec8d50984da9d64025d7b55c4, type: 3}
-    - {fileID: -406339771, guid: d8578cdec8d50984da9d64025d7b55c4, type: 3}
-    - {fileID: -71083603, guid: d8578cdec8d50984da9d64025d7b55c4, type: 3}
+    - {fileID: 724774383, guid: 28f999073f0376b47b2e5fabf476a5ce, type: 3}
+    - {fileID: -695692160, guid: 28f999073f0376b47b2e5fabf476a5ce, type: 3}
+    - {fileID: 1976253830, guid: 28f999073f0376b47b2e5fabf476a5ce, type: 3}
+    - {fileID: 1302386223, guid: 28f999073f0376b47b2e5fabf476a5ce, type: 3}
+    - {fileID: -406339771, guid: 28f999073f0376b47b2e5fabf476a5ce, type: 3}
+    - {fileID: -71083603, guid: 28f999073f0376b47b2e5fabf476a5ce, type: 3}
   - title: COSMIC BLUE
     unlockXP: 150
-    body: {fileID: 1097525389, guid: 40746dbb6d99006479ba557d2770ef4e, type: 3}
-    nose: {fileID: -734664628, guid: 40746dbb6d99006479ba557d2770ef4e, type: 3}
-    finL: {fileID: 308933012, guid: 40746dbb6d99006479ba557d2770ef4e, type: 3}
-    finR: {fileID: 447491871, guid: 40746dbb6d99006479ba557d2770ef4e, type: 3}
+    body: {fileID: 1097525389, guid: 5a19462d3e94d6b4f854cab960c44da3, type: 3}
+    nose: {fileID: -734664628, guid: 5a19462d3e94d6b4f854cab960c44da3, type: 3}
+    finL: {fileID: 308933012, guid: 5a19462d3e94d6b4f854cab960c44da3, type: 3}
+    finR: {fileID: 447491871, guid: 5a19462d3e94d6b4f854cab960c44da3, type: 3}
     bodyOpaque:
       serializedVersion: 2
       x: 14
@@ -30314,10 +30366,10 @@ MonoBehaviour:
     - {fileID: 512435973189545175, guid: 06410d7bdafb6e94d9f671f89aee2a71, type: 3}
   - title: ECO GREEN
     unlockXP: 400
-    body: {fileID: -2133043339, guid: 40746dbb6d99006479ba557d2770ef4e, type: 3}
-    nose: {fileID: -468258386, guid: 40746dbb6d99006479ba557d2770ef4e, type: 3}
-    finL: {fileID: 1037547870, guid: 40746dbb6d99006479ba557d2770ef4e, type: 3}
-    finR: {fileID: 295962608, guid: 40746dbb6d99006479ba557d2770ef4e, type: 3}
+    body: {fileID: -2133043339, guid: 5a19462d3e94d6b4f854cab960c44da3, type: 3}
+    nose: {fileID: -468258386, guid: 5a19462d3e94d6b4f854cab960c44da3, type: 3}
+    finL: {fileID: 1037547870, guid: 5a19462d3e94d6b4f854cab960c44da3, type: 3}
+    finR: {fileID: 295962608, guid: 5a19462d3e94d6b4f854cab960c44da3, type: 3}
     bodyOpaque:
       serializedVersion: 2
       x: 4
@@ -30348,10 +30400,10 @@ MonoBehaviour:
     - {fileID: 8777784989204355086, guid: b9dd4eda73672ff4081e6aead80f37fc, type: 3}
   - title: VOID PURPLE
     unlockXP: 700
-    body: {fileID: 591845981, guid: 40746dbb6d99006479ba557d2770ef4e, type: 3}
-    nose: {fileID: 1630550033, guid: 40746dbb6d99006479ba557d2770ef4e, type: 3}
-    finL: {fileID: -117587660, guid: 40746dbb6d99006479ba557d2770ef4e, type: 3}
-    finR: {fileID: -1219804479, guid: 40746dbb6d99006479ba557d2770ef4e, type: 3}
+    body: {fileID: 591845981, guid: 5a19462d3e94d6b4f854cab960c44da3, type: 3}
+    nose: {fileID: 1630550033, guid: 5a19462d3e94d6b4f854cab960c44da3, type: 3}
+    finL: {fileID: -117587660, guid: 5a19462d3e94d6b4f854cab960c44da3, type: 3}
+    finR: {fileID: -1219804479, guid: 5a19462d3e94d6b4f854cab960c44da3, type: 3}
     bodyOpaque:
       serializedVersion: 2
       x: 15
@@ -30440,10 +30492,10 @@ MonoBehaviour:
   frameLocked: {r: 0.3, g: 0.34, b: 0.42, a: 1}
   rankBadge: {fileID: 1523248622}
   rankBadges:
-  - {fileID: -1405040761, guid: c9dad548c94d5e94e98f1184b208f047, type: 3}
-  - {fileID: 835256879, guid: c9dad548c94d5e94e98f1184b208f047, type: 3}
-  - {fileID: -1898956103, guid: c9dad548c94d5e94e98f1184b208f047, type: 3}
-  - {fileID: 1744214919, guid: c9dad548c94d5e94e98f1184b208f047, type: 3}
+  - {fileID: -1405040761, guid: 52ad8762683fb9b4bbc680b7ccf6da5c, type: 3}
+  - {fileID: 835256879, guid: 52ad8762683fb9b4bbc680b7ccf6da5c, type: 3}
+  - {fileID: -1898956103, guid: 52ad8762683fb9b4bbc680b7ccf6da5c, type: 3}
+  - {fileID: 1744214919, guid: 52ad8762683fb9b4bbc680b7ccf6da5c, type: 3}
   unlockGroup: {fileID: 579864030}
   unlockPanel: {fileID: 547426106}
   unlockBadge: {fileID: 1226104132}
@@ -30643,7 +30695,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 1930433134}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 1126256287}
+  m_Script: {fileID: 11500000, guid: 72e0ad7db0050a241bb5807f247b4006, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SpaceAcademyV2.ButtonFx
   hoverScale: 1.06
@@ -30677,7 +30729,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -1067941752, guid: a9da6e01375c8354db442d3b74c84f5c, type: 3}
+  m_Sprite: {fileID: -1067941752, guid: 9a3eee8d7c00b7c4fa125d8dcf31abed, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -30887,7 +30939,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 1954639932}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 1661318463}
+  m_Script: {fileID: 11500000, guid: 72e0ad7db0050a241bb5807f247b4006, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SpaceAcademyV2.ButtonFx
   hoverScale: 1.06
@@ -30922,10 +30974,10 @@ MonoBehaviour:
     m_ColorMultiplier: 1
     m_FadeDuration: 0.1
   m_SpriteState:
-    m_HighlightedSprite: {fileID: -1868854924, guid: 3ce156ba6e8ca0146b02edefc1f654f8, type: 3}
-    m_PressedSprite: {fileID: 1210071796, guid: 3ce156ba6e8ca0146b02edefc1f654f8, type: 3}
-    m_SelectedSprite: {fileID: 240162608, guid: 3ce156ba6e8ca0146b02edefc1f654f8, type: 3}
-    m_DisabledSprite: {fileID: -152123547, guid: 3ce156ba6e8ca0146b02edefc1f654f8, type: 3}
+    m_HighlightedSprite: {fileID: -1868854924, guid: 985dbdcd6c850b340904bf0e99e276a7, type: 3}
+    m_PressedSprite: {fileID: 1210071796, guid: 985dbdcd6c850b340904bf0e99e276a7, type: 3}
+    m_SelectedSprite: {fileID: 240162608, guid: 985dbdcd6c850b340904bf0e99e276a7, type: 3}
+    m_DisabledSprite: {fileID: -152123547, guid: 985dbdcd6c850b340904bf0e99e276a7, type: 3}
   m_AnimationTriggers:
     m_NormalTrigger: Normal
     m_HighlightedTrigger: Highlighted
@@ -30957,7 +31009,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 240162608, guid: 3ce156ba6e8ca0146b02edefc1f654f8, type: 3}
+  m_Sprite: {fileID: 240162608, guid: 985dbdcd6c850b340904bf0e99e276a7, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -31169,7 +31221,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -220903568, guid: c9dad548c94d5e94e98f1184b208f047, type: 3}
+  m_Sprite: {fileID: -220903568, guid: 52ad8762683fb9b4bbc680b7ccf6da5c, type: 3}
   m_Type: 0
   m_PreserveAspect: 1
   m_FillCenter: 1
@@ -31320,7 +31372,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -673110260, guid: 8a4894ec73c1c124aaa403fc2db567ec, type: 3}
+  m_Sprite: {fileID: -673110260, guid: 19e2faf63c72946479de2ba67adf641c, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -31436,19 +31488,19 @@ MonoBehaviour:
   - {fileID: 1146176518}
   - {fileID: 1165480975}
   planetActive:
-  - {fileID: 2131795147, guid: cd6e74619da381f45a72752b1545728d, type: 3}
-  - {fileID: 1578644879, guid: cd6e74619da381f45a72752b1545728d, type: 3}
-  - {fileID: 1865209048, guid: cd6e74619da381f45a72752b1545728d, type: 3}
-  - {fileID: 229965485, guid: db22f2cebfd5e7b49a42a2d8aeff5cea, type: 3}
-  - {fileID: 1416316931, guid: db22f2cebfd5e7b49a42a2d8aeff5cea, type: 3}
-  - {fileID: 663338935, guid: db22f2cebfd5e7b49a42a2d8aeff5cea, type: 3}
+  - {fileID: 2131795147, guid: 2f044fd5e8cb5d74ab92f157d4eb9c0b, type: 3}
+  - {fileID: 1578644879, guid: 2f044fd5e8cb5d74ab92f157d4eb9c0b, type: 3}
+  - {fileID: 1865209048, guid: 2f044fd5e8cb5d74ab92f157d4eb9c0b, type: 3}
+  - {fileID: 229965485, guid: c06cd6fc4b403e9428c37815fe8985fc, type: 3}
+  - {fileID: 1416316931, guid: c06cd6fc4b403e9428c37815fe8985fc, type: 3}
+  - {fileID: 663338935, guid: c06cd6fc4b403e9428c37815fe8985fc, type: 3}
   planetInactive:
-  - {fileID: -1763575007, guid: cd6e74619da381f45a72752b1545728d, type: 3}
-  - {fileID: 346411709, guid: cd6e74619da381f45a72752b1545728d, type: 3}
-  - {fileID: -1206169006, guid: cd6e74619da381f45a72752b1545728d, type: 3}
-  - {fileID: -81715831, guid: db22f2cebfd5e7b49a42a2d8aeff5cea, type: 3}
-  - {fileID: -281957393, guid: db22f2cebfd5e7b49a42a2d8aeff5cea, type: 3}
-  - {fileID: -131256567, guid: db22f2cebfd5e7b49a42a2d8aeff5cea, type: 3}
+  - {fileID: -1763575007, guid: 2f044fd5e8cb5d74ab92f157d4eb9c0b, type: 3}
+  - {fileID: 346411709, guid: 2f044fd5e8cb5d74ab92f157d4eb9c0b, type: 3}
+  - {fileID: -1206169006, guid: 2f044fd5e8cb5d74ab92f157d4eb9c0b, type: 3}
+  - {fileID: -81715831, guid: c06cd6fc4b403e9428c37815fe8985fc, type: 3}
+  - {fileID: -281957393, guid: c06cd6fc4b403e9428c37815fe8985fc, type: 3}
+  - {fileID: -131256567, guid: c06cd6fc4b403e9428c37815fe8985fc, type: 3}
   skyImage: {fileID: 1373097079}
   surfaceImage: {fileID: 1402876316}
   atmosphereImage: {fileID: 1748587954}
@@ -31456,16 +31508,16 @@ MonoBehaviour:
   - {fileID: 0}
   - {fileID: 0}
   - {fileID: 0}
-  - {fileID: -1413251749, guid: db22f2cebfd5e7b49a42a2d8aeff5cea, type: 3}
-  - {fileID: 798621964, guid: db22f2cebfd5e7b49a42a2d8aeff5cea, type: 3}
-  - {fileID: -951921698, guid: db22f2cebfd5e7b49a42a2d8aeff5cea, type: 3}
+  - {fileID: -1413251749, guid: c06cd6fc4b403e9428c37815fe8985fc, type: 3}
+  - {fileID: 798621964, guid: c06cd6fc4b403e9428c37815fe8985fc, type: 3}
+  - {fileID: -951921698, guid: c06cd6fc4b403e9428c37815fe8985fc, type: 3}
   surfaceSprites:
-  - {fileID: 1914665414, guid: 25a5fb542acebf94daeece435f285d42, type: 3}
-  - {fileID: 403435795, guid: 25a5fb542acebf94daeece435f285d42, type: 3}
-  - {fileID: 1826693834, guid: 25a5fb542acebf94daeece435f285d42, type: 3}
-  - {fileID: 1507660068, guid: db22f2cebfd5e7b49a42a2d8aeff5cea, type: 3}
-  - {fileID: -677347260, guid: db22f2cebfd5e7b49a42a2d8aeff5cea, type: 3}
-  - {fileID: -1837987839, guid: db22f2cebfd5e7b49a42a2d8aeff5cea, type: 3}
+  - {fileID: 1914665414, guid: 92428952fd8241b4bbc8f2bc8b14762d, type: 3}
+  - {fileID: 403435795, guid: 92428952fd8241b4bbc8f2bc8b14762d, type: 3}
+  - {fileID: 1826693834, guid: 92428952fd8241b4bbc8f2bc8b14762d, type: 3}
+  - {fileID: 1507660068, guid: c06cd6fc4b403e9428c37815fe8985fc, type: 3}
+  - {fileID: -677347260, guid: c06cd6fc4b403e9428c37815fe8985fc, type: 3}
+  - {fileID: -1837987839, guid: c06cd6fc4b403e9428c37815fe8985fc, type: 3}
   starsGroup: {fileID: 501468598}
   massSlider: {fileID: 1427251270}
   massLabel: {fileID: 2127895360}
@@ -31478,16 +31530,23 @@ MonoBehaviour:
   astronautButton: {fileID: 406269234}
   astronautImage: {fileID: 406269235}
   astronautFrames:
-  - {fileID: -797239763, guid: db22f2cebfd5e7b49a42a2d8aeff5cea, type: 3}
-  - {fileID: 1778578780, guid: db22f2cebfd5e7b49a42a2d8aeff5cea, type: 3}
-  - {fileID: -1519657790, guid: db22f2cebfd5e7b49a42a2d8aeff5cea, type: 3}
-  - {fileID: -1177369315, guid: db22f2cebfd5e7b49a42a2d8aeff5cea, type: 3}
-  - {fileID: 506294457, guid: db22f2cebfd5e7b49a42a2d8aeff5cea, type: 3}
-  - {fileID: 1174241738, guid: db22f2cebfd5e7b49a42a2d8aeff5cea, type: 3}
-  - {fileID: 2037512033, guid: db22f2cebfd5e7b49a42a2d8aeff5cea, type: 3}
+  - {fileID: -797239763, guid: c06cd6fc4b403e9428c37815fe8985fc, type: 3}
+  - {fileID: 1778578780, guid: c06cd6fc4b403e9428c37815fe8985fc, type: 3}
+  - {fileID: -1519657790, guid: c06cd6fc4b403e9428c37815fe8985fc, type: 3}
+  - {fileID: -1177369315, guid: c06cd6fc4b403e9428c37815fe8985fc, type: 3}
+  - {fileID: 506294457, guid: c06cd6fc4b403e9428c37815fe8985fc, type: 3}
+  - {fileID: 1174241738, guid: c06cd6fc4b403e9428c37815fe8985fc, type: 3}
+  - {fileID: 2037512033, guid: c06cd6fc4b403e9428c37815fe8985fc, type: 3}
   idleFps: 5
   astronautScale: 0.8
-  astronautFootPad: []
+  astronautFootPad:
+  - 11
+  - 0
+  - 5
+  - 7
+  - 35
+  - 7
+  - 11
   astronautHint: {fileID: 1976596702}
   needle: {fileID: 1468584969}
   spring: {fileID: 1142918392}
@@ -31891,7 +31950,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -1067941752, guid: a9da6e01375c8354db442d3b74c84f5c, type: 3}
+  m_Sprite: {fileID: -1067941752, guid: 9a3eee8d7c00b7c4fa125d8dcf31abed, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -31918,7 +31977,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 1986283575}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 1126256287}
+  m_Script: {fileID: 11500000, guid: 72e0ad7db0050a241bb5807f247b4006, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SpaceAcademyV2.ButtonFx
   hoverScale: 1.06
@@ -32092,7 +32151,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 986839325, guid: c9dad548c94d5e94e98f1184b208f047, type: 3}
+  m_Sprite: {fileID: 986839325, guid: 52ad8762683fb9b4bbc680b7ccf6da5c, type: 3}
   m_Type: 0
   m_PreserveAspect: 1
   m_FillCenter: 1
@@ -32489,7 +32548,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -1067941752, guid: a9da6e01375c8354db442d3b74c84f5c, type: 3}
+  m_Sprite: {fileID: -1067941752, guid: 9a3eee8d7c00b7c4fa125d8dcf31abed, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -32516,7 +32575,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 2006926745}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 1126256287}
+  m_Script: {fileID: 11500000, guid: 72e0ad7db0050a241bb5807f247b4006, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SpaceAcademyV2.ButtonFx
   hoverScale: 1.06
@@ -32650,7 +32709,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 2032449952}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 1116743520}
+  m_Script: {fileID: 11500000, guid: 72e0ad7db0050a241bb5807f247b4006, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SpaceAcademyV2.ButtonFx
   hoverScale: 1.04
@@ -32795,7 +32854,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -220903568, guid: c9dad548c94d5e94e98f1184b208f047, type: 3}
+  m_Sprite: {fileID: -220903568, guid: 52ad8762683fb9b4bbc680b7ccf6da5c, type: 3}
   m_Type: 0
   m_PreserveAspect: 1
   m_FillCenter: 1
@@ -32945,7 +33004,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 5368379, guid: 327e7935097e01949901e2707c4b460c, type: 3}
+  m_Sprite: {fileID: 5368379, guid: 354aebdef4e29ed49856605f758a4a75, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -33375,7 +33434,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -2058609320, guid: 89746842f31fad941b4e7b4a3de68f1f, type: 3}
+  m_Sprite: {fileID: -2058609320, guid: fc653887eb418f345ab42b09a162e469, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -33470,19 +33529,19 @@ MonoBehaviour:
   marker: {fileID: 235492532}
   padPoint: {fileID: 185191751}
   flameSmall:
-  - {fileID: -313293716, guid: d8578cdec8d50984da9d64025d7b55c4, type: 3}
-  - {fileID: -751861471, guid: d8578cdec8d50984da9d64025d7b55c4, type: 3}
-  - {fileID: -204548685, guid: d8578cdec8d50984da9d64025d7b55c4, type: 3}
-  - {fileID: -1002253246, guid: d8578cdec8d50984da9d64025d7b55c4, type: 3}
-  - {fileID: 228768129, guid: d8578cdec8d50984da9d64025d7b55c4, type: 3}
-  - {fileID: 1819884981, guid: d8578cdec8d50984da9d64025d7b55c4, type: 3}
+  - {fileID: -313293716, guid: ed69f4636c81a8b47a859facf091340c, type: 3}
+  - {fileID: -751861471, guid: ed69f4636c81a8b47a859facf091340c, type: 3}
+  - {fileID: -204548685, guid: ed69f4636c81a8b47a859facf091340c, type: 3}
+  - {fileID: -1002253246, guid: ed69f4636c81a8b47a859facf091340c, type: 3}
+  - {fileID: 228768129, guid: ed69f4636c81a8b47a859facf091340c, type: 3}
+  - {fileID: 1819884981, guid: ed69f4636c81a8b47a859facf091340c, type: 3}
   flameBig:
-  - {fileID: 724774383, guid: d8578cdec8d50984da9d64025d7b55c4, type: 3}
-  - {fileID: -695692160, guid: d8578cdec8d50984da9d64025d7b55c4, type: 3}
-  - {fileID: 1976253830, guid: d8578cdec8d50984da9d64025d7b55c4, type: 3}
-  - {fileID: 1302386223, guid: d8578cdec8d50984da9d64025d7b55c4, type: 3}
-  - {fileID: -406339771, guid: d8578cdec8d50984da9d64025d7b55c4, type: 3}
-  - {fileID: -71083603, guid: d8578cdec8d50984da9d64025d7b55c4, type: 3}
+  - {fileID: 724774383, guid: ed69f4636c81a8b47a859facf091340c, type: 3}
+  - {fileID: -695692160, guid: ed69f4636c81a8b47a859facf091340c, type: 3}
+  - {fileID: 1976253830, guid: ed69f4636c81a8b47a859facf091340c, type: 3}
+  - {fileID: 1302386223, guid: ed69f4636c81a8b47a859facf091340c, type: 3}
+  - {fileID: -406339771, guid: ed69f4636c81a8b47a859facf091340c, type: 3}
+  - {fileID: -71083603, guid: ed69f4636c81a8b47a859facf091340c, type: 3}
   altText: {fileID: 2108575828}
   speedText: {fileID: 1616736471}
   accText: {fileID: 1845554314}
@@ -33572,7 +33631,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -900237954, guid: 89746842f31fad941b4e7b4a3de68f1f, type: 3}
+  m_Sprite: {fileID: -900237954, guid: fc653887eb418f345ab42b09a162e469, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -34694,7 +34753,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -949391626, guid: 89746842f31fad941b4e7b4a3de68f1f, type: 3}
+  m_Sprite: {fileID: -949391626, guid: 1d3daf62d405b7941b1fdba9870ca942, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1

@@ -51,6 +51,14 @@ public class UITheme : ScriptableObject
     public float padding      = 16f;
     public float spacing      = 10f;
 
+    // Phase 1 (core loop UI): 9-sliced sprite references. Added at the end so
+    // existing serialized values above are untouched.
+    [Header("Sprites (9-slice)")]
+    public Sprite panelSprite;        // rounded panel with cyan border
+    public Sprite buttonSprite;       // rounded button body
+    public Sprite progressBackSprite; // progress bar track
+    public Sprite progressFillSprite; // progress bar fill
+
     // Optional convenience: first UITheme found in a Resources folder.
     // Not used by anything yet; later tasks may use it.
     private static UITheme cached;

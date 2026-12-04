@@ -1,0 +1,1407 @@
+fileFormatVersion: 2
+guid: 0178b68d45de8584986b68cf0df140ea
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Gl_Blue_Wide_Normal
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 870
+        width: 297
+        height: 132
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 53, y: 40, z: 53, w: 40}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d208024de07e43140835a120fd4938bb
+      internalID: -1348086272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gl_Blue_Wide_Hover
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 869
+        width: 304
+        height: 139
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 56, y: 42, z: 56, w: 42}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d16a8233a9a488b40aba43944024f379
+      internalID: -1109224321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gl_Blue_Wide_Pressed
+      rect:
+        serializedVersion: 2
+        x: 636
+        y: 870
+        width: 301
+        height: 141
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 56, y: 42, z: 56, w: 42}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 24215fa76d0145e40bc4402051f6de02
+      internalID: 1365292201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gl_Blue_Wide_Disabled
+      rect:
+        serializedVersion: 2
+        x: 946
+        y: 873
+        width: 282
+        height: 141
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 56, y: 42, z: 56, w: 42}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 18fe81cc2f0b99a4691866b13bf94f82
+      internalID: 1772946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gl_Orange_Wide_Normal
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 764
+        width: 301
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 41, y: 31, z: 41, w: 31}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 532c57279937127408dfe57a0d8633b8
+      internalID: -1988114760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gl_Orange_Wide_Hover
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 761
+        width: 303
+        height: 109
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 44, y: 33, z: 44, w: 33}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 13dc41a1a51730f4dba7266496660dee
+      internalID: 185300967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gl_Orange_Wide_Pressed
+      rect:
+        serializedVersion: 2
+        x: 630
+        y: 766
+        width: 309
+        height: 107
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 43, y: 32, z: 43, w: 32}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 409097135d2b6ab49906ddf960e72235
+      internalID: -1937305886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gl_Orange_Wide_Disabled
+      rect:
+        serializedVersion: 2
+        x: 944
+        y: 766
+        width: 283
+        height: 106
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 42, y: 32, z: 42, w: 32}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7717dec6b3d0ec1468ca0ca194e00530
+      internalID: 434758839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gl_Green_Wide_Normal
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 654
+        width: 309
+        height: 106
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 42, y: 32, z: 42, w: 32}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4f902ba5dfdae5941a34b388b1349763
+      internalID: -1285794161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gl_Green_Wide_Hover
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 654
+        width: 305
+        height: 106
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 42, y: 32, z: 42, w: 32}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 850050581c2e447448ccc9de5bb8fcc4
+      internalID: -983041576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gl_Green_Wide_Pressed
+      rect:
+        serializedVersion: 2
+        x: 636
+        y: 655
+        width: 303
+        height: 106
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 42, y: 32, z: 42, w: 32}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a1c3f64e78c49834a9bcf34209a9067d
+      internalID: 1823135071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gl_Green_Wide_Disabled
+      rect:
+        serializedVersion: 2
+        x: 942
+        y: 655
+        width: 298
+        height: 107
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 43, y: 32, z: 43, w: 32}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ae13ac28f5064cf4c96ab42b4b101ad7
+      internalID: -1099743755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gl_Red_Wide_Normal
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 544
+        width: 308
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 44, y: 33, z: 44, w: 33}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0252b96b28045044b9c00cf5d470a3e4
+      internalID: -141436320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gl_Red_Wide_Hover
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 543
+        width: 306
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 44, y: 33, z: 44, w: 33}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8dd3ed95adaf7ed4ea6b3f226a0bab70
+      internalID: -1083257182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gl_Red_Wide_Pressed
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 544
+        width: 302
+        height: 111
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 44, y: 33, z: 44, w: 33}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 371372b4aaa54224186427887b86e7ee
+      internalID: 1839163727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gl_Red_Wide_Disabled
+      rect:
+        serializedVersion: 2
+        x: 942
+        y: 545
+        width: 303
+        height: 108
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 43, y: 32, z: 43, w: 32}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f5fbadba4c32c6549af0e3c0d2076a70
+      internalID: 1215598007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gl_Blue_Slim_Normal
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 441
+        width: 282
+        height: 87
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 35, y: 26, z: 35, w: 26}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9a57f90fa1a391a46b9a25e413205719
+      internalID: -1998122304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gl_Blue_Slim_Hover
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 440
+        width: 258
+        height: 86
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 34, y: 26, z: 34, w: 26}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 55b58e6c76682ed489c253787e034de1
+      internalID: -566236279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gl_Blue_Slim_Pressed
+      rect:
+        serializedVersion: 2
+        x: 556
+        y: 442
+        width: 254
+        height: 84
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 34, y: 25, z: 34, w: 25}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8086afbcddbc9d749b1ee812dee16f9c
+      internalID: 1040961669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gl_Blue_Slim_Disabled
+      rect:
+        serializedVersion: 2
+        x: 817
+        y: 441
+        width: 245
+        height: 88
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 35, y: 26, z: 35, w: 26}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9cf82d379d96f574f860d7f7903939f1
+      internalID: 2128913374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gl_Blue_Square_Normal
+      rect:
+        serializedVersion: 2
+        x: 1076
+        y: 441
+        width: 116
+        height: 100
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a5281398b1664174d973f7242139c09d
+      internalID: -1640623910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gl_Blue_Square_Hover
+      rect:
+        serializedVersion: 2
+        x: 1195
+        y: 440
+        width: 107
+        height: 100
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3c2eaddcc9b539f408ddacb0cf754eaa
+      internalID: -754228529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gl_Blue_Square_Pressed
+      rect:
+        serializedVersion: 2
+        x: 1304
+        y: 440
+        width: 106
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2ca13c6ac66876140974a54389d63539
+      internalID: -452357298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gl_Blue_Square_Disabled
+      rect:
+        serializedVersion: 2
+        x: 1417
+        y: 443
+        width: 110
+        height: 99
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b131f3bc613a5414d96b1112b1f44d40
+      internalID: -928462573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gl_BlueGlow_Slim_Normal
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 93
+        width: 266
+        height: 91
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 36, y: 27, z: 36, w: 27}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7b8b8fb7c5562d7419ee57ac053594b0
+      internalID: -118055646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gl_BlueGlow_Slim_Hover
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 92
+        width: 260
+        height: 87
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 35, y: 26, z: 35, w: 26}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 76982ffedbd804341ba58a4d4ec77e36
+      internalID: 1007678359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gl_BlueGlow_Slim_Pressed
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 94
+        width: 269
+        height: 88
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 35, y: 26, z: 35, w: 26}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b2b0598124fca23458028baa0358c028
+      internalID: 1581082284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gl_BlueGlow_Slim_Disabled
+      rect:
+        serializedVersion: 2
+        x: 815
+        y: 91
+        width: 259
+        height: 91
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 36, y: 27, z: 36, w: 27}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0bf981b5f2fa57645b3a50dbf4d1af43
+      internalID: -1889541791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gl_Blue_Round_Normal
+      rect:
+        serializedVersion: 2
+        x: 1087
+        y: 80
+        width: 97
+        height: 67
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a76562eb341cae444b5b460801ea5c3b
+      internalID: -83552667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gl_Blue_Round_Hover
+      rect:
+        serializedVersion: 2
+        x: 1199
+        y: 80
+        width: 94
+        height: 67
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 96d9fbff113cd6244ad69b3797e01d38
+      internalID: 1030959209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gl_Blue_Round_Pressed
+      rect:
+        serializedVersion: 2
+        x: 1311
+        y: 80
+        width: 90
+        height: 67
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 21f25f7f3800b8445887040a753db50a
+      internalID: -698122425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gl_Blue_Round_Disabled
+      rect:
+        serializedVersion: 2
+        x: 1428
+        y: 80
+        width: 86
+        height: 67
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 81731291c2600284082b12072745fb0f
+      internalID: 1377795014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gl_Orange_Slim_Normal
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 360
+        width: 280
+        height: 77
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 31, y: 23, z: 31, w: 23}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 07d534916890e7e4abe48cb08274a390
+      internalID: -2135287524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gl_Orange_Slim_Hover
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 361
+        width: 265
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 30, y: 23, z: 30, w: 23}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eeeb87945e5d76e45bdf87f5e695241c
+      internalID: 275686292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gl_Orange_Slim_Pressed
+      rect:
+        serializedVersion: 2
+        x: 561
+        y: 357
+        width: 254
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 32, y: 24, z: 32, w: 24}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 75ad14a69c013d045bce88c48827ad38
+      internalID: 1521825227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gl_Orange_Slim_Disabled
+      rect:
+        serializedVersion: 2
+        x: 818
+        y: 361
+        width: 255
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 30, y: 23, z: 30, w: 23}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 38351eeff7d228a409d093bc9bf08021
+      internalID: -1544021391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gl_Orange_Square_Normal
+      rect:
+        serializedVersion: 2
+        x: 1082
+        y: 342
+        width: 111
+        height: 95
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eb2803bed204a9047a38b7a81e63e0e6
+      internalID: -46451479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gl_Orange_Square_Hover
+      rect:
+        serializedVersion: 2
+        x: 1199
+        y: 338
+        width: 105
+        height: 99
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c24f64dc2fbadf14cb637e99053cbf93
+      internalID: 576391698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gl_Orange_Square_Pressed
+      rect:
+        serializedVersion: 2
+        x: 1308
+        y: 340
+        width: 103
+        height: 99
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7e4079ad287a1ff43b74706cda33d945
+      internalID: -2023979277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gl_Orange_Square_Disabled
+      rect:
+        serializedVersion: 2
+        x: 1416
+        y: 341
+        width: 107
+        height: 100
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f04277b0be6598b49a89a15acb2f60d9
+      internalID: -839416175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gl_Green_Square_Normal
+      rect:
+        serializedVersion: 2
+        x: 1077
+        y: 242
+        width: 112
+        height: 96
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0f9f5d16cdf2774488f16f35aba4726f
+      internalID: 71081310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gl_Green_Square_Hover
+      rect:
+        serializedVersion: 2
+        x: 1195
+        y: 241
+        width: 110
+        height: 98
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7a58d7abce709d246a7d8699d137416f
+      internalID: 365766452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gl_Green_Square_Pressed
+      rect:
+        serializedVersion: 2
+        x: 1309
+        y: 243
+        width: 104
+        height: 96
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 78232dfbd97b5434bafa26e85575ea7e
+      internalID: -49862476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gl_Green_Square_Disabled
+      rect:
+        serializedVersion: 2
+        x: 1415
+        y: 243
+        width: 116
+        height: 97
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 39a2f205e9c13344bb3018191ce057ed
+      internalID: -319115177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gl_Red_Square_Normal
+      rect:
+        serializedVersion: 2
+        x: 1078
+        y: 148
+        width: 117
+        height: 92
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ae1933596d261e6489f4e1ca10299ccf
+      internalID: 476369165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gl_Red_Square_Hover
+      rect:
+        serializedVersion: 2
+        x: 1196
+        y: 146
+        width: 107
+        height: 94
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: db1f41227aa739c4a9071fb46f5add9e
+      internalID: 287545082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gl_Red_Square_Pressed
+      rect:
+        serializedVersion: 2
+        x: 1307
+        y: 147
+        width: 103
+        height: 94
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d0f972124fdb1b949b648e7192598968
+      internalID: 996573993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gl_Red_Square_Disabled
+      rect:
+        serializedVersion: 2
+        x: 1415
+        y: 146
+        width: 121
+        height: 95
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8aa935623d560c647a846930b7d6dad6
+      internalID: -50334685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gl_Green_Slim_Normal
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 281
+        width: 285
+        height: 77
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 31, y: 23, z: 31, w: 23}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6b9bbc6bab813b04da31e5c60493439b
+      internalID: -449768571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gl_Green_Slim_Hover
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 278
+        width: 260
+        height: 83
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 33, y: 25, z: 33, w: 25}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0ee5d993246a2f849b89e5e8c4ac764d
+      internalID: -367041045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gl_Green_Slim_Pressed
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 281
+        width: 256
+        height: 79
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 32, y: 24, z: 32, w: 24}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dfe7c1b82eb396b4485145723e6e0157
+      internalID: -2017157284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gl_Green_Slim_Disabled
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 282
+        width: 244
+        height: 77
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 31, y: 23, z: 31, w: 23}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3cd6cb10a42813744b8a3c11918b1ebb
+      internalID: -1193066560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gl_Red_Slim_Normal
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 200
+        width: 281
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 30, y: 23, z: 30, w: 23}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 127f4d6a3e2e30447ab2b6c2c86978ff
+      internalID: 188355217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gl_Red_Slim_Hover
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 200
+        width: 263
+        height: 75
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 30, y: 22, z: 30, w: 22}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ef3a593672a7df44f9ca8947d6f7d4a3
+      internalID: 1882148295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gl_Red_Slim_Pressed
+      rect:
+        serializedVersion: 2
+        x: 563
+        y: 202
+        width: 254
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 30, y: 22, z: 30, w: 22}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6c13ba20d32a3804c8c12768986b8e73
+      internalID: 2039703510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gl_Red_Slim_Disabled
+      rect:
+        serializedVersion: 2
+        x: 821
+        y: 199
+        width: 248
+        height: 78
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 31, y: 23, z: 31, w: 23}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5038cea43d9e7c342b080e2f207afde8
+      internalID: 1707598202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 301fc1dcc4d38594b9655bb8386f7cb0
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Gl_BlueGlow_Slim_Disabled: -1889541791
+      Gl_BlueGlow_Slim_Hover: 1007678359
+      Gl_BlueGlow_Slim_Normal: -118055646
+      Gl_BlueGlow_Slim_Pressed: 1581082284
+      Gl_Blue_Round_Disabled: 1377795014
+      Gl_Blue_Round_Hover: 1030959209
+      Gl_Blue_Round_Normal: -83552667
+      Gl_Blue_Round_Pressed: -698122425
+      Gl_Blue_Slim_Disabled: 2128913374
+      Gl_Blue_Slim_Hover: -566236279
+      Gl_Blue_Slim_Normal: -1998122304
+      Gl_Blue_Slim_Pressed: 1040961669
+      Gl_Blue_Square_Disabled: -928462573
+      Gl_Blue_Square_Hover: -754228529
+      Gl_Blue_Square_Normal: -1640623910
+      Gl_Blue_Square_Pressed: -452357298
+      Gl_Blue_Wide_Disabled: 1772946
+      Gl_Blue_Wide_Hover: -1109224321
+      Gl_Blue_Wide_Normal: -1348086272
+      Gl_Blue_Wide_Pressed: 1365292201
+      Gl_Green_Slim_Disabled: -1193066560
+      Gl_Green_Slim_Hover: -367041045
+      Gl_Green_Slim_Normal: -449768571
+      Gl_Green_Slim_Pressed: -2017157284
+      Gl_Green_Square_Disabled: -319115177
+      Gl_Green_Square_Hover: 365766452
+      Gl_Green_Square_Normal: 71081310
+      Gl_Green_Square_Pressed: -49862476
+      Gl_Green_Wide_Disabled: -1099743755
+      Gl_Green_Wide_Hover: -983041576
+      Gl_Green_Wide_Normal: -1285794161
+      Gl_Green_Wide_Pressed: 1823135071
+      Gl_Orange_Slim_Disabled: -1544021391
+      Gl_Orange_Slim_Hover: 275686292
+      Gl_Orange_Slim_Normal: -2135287524
+      Gl_Orange_Slim_Pressed: 1521825227
+      Gl_Orange_Square_Disabled: -839416175
+      Gl_Orange_Square_Hover: 576391698
+      Gl_Orange_Square_Normal: -46451479
+      Gl_Orange_Square_Pressed: -2023979277
+      Gl_Orange_Wide_Disabled: 434758839
+      Gl_Orange_Wide_Hover: 185300967
+      Gl_Orange_Wide_Normal: -1988114760
+      Gl_Orange_Wide_Pressed: -1937305886
+      Gl_Red_Slim_Disabled: 1707598202
+      Gl_Red_Slim_Hover: 1882148295
+      Gl_Red_Slim_Normal: 188355217
+      Gl_Red_Slim_Pressed: 2039703510
+      Gl_Red_Square_Disabled: -50334685
+      Gl_Red_Square_Hover: 287545082
+      Gl_Red_Square_Normal: 476369165
+      Gl_Red_Square_Pressed: 996573993
+      Gl_Red_Wide_Disabled: 1215598007
+      Gl_Red_Wide_Hover: -1083257182
+      Gl_Red_Wide_Normal: -141436320
+      Gl_Red_Wide_Pressed: 1839163727
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

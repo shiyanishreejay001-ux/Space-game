@@ -1,0 +1,577 @@
+fileFormatVersion: 2
+guid: da009390a64f34143a368d06573b492f
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Space Sci-Fi Victory UI Asset Sheet_0
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 395
+        width: 914
+        height: 628
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d2b8f7cf71688b24f9afffa9a1021892
+      internalID: -890419041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Sci-Fi Victory UI Asset Sheet_1
+      rect:
+        serializedVersion: 2
+        x: 926
+        y: 856
+        width: 608
+        height: 168
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d14f9ab77a733234ebdb1207d057d346
+      internalID: 1701822997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Sci-Fi Victory UI Asset Sheet_2
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 778
+        width: 565
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9dcb660624c279243a94369aad8ac47b
+      internalID: 1444656898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Sci-Fi Victory UI Asset Sheet_3
+      rect:
+        serializedVersion: 2
+        x: 957
+        y: 722
+        width: 572
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fa6595938cd91964bb815d645ffab870
+      internalID: 865451377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Sci-Fi Victory UI Asset Sheet_4
+      rect:
+        serializedVersion: 2
+        x: 978
+        y: 667
+        width: 558
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2004bdf467bc7854ebe90ccc4197c63e
+      internalID: -625741618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Sci-Fi Victory UI Asset Sheet_5
+      rect:
+        serializedVersion: 2
+        x: 955
+        y: 612
+        width: 557
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6ef1b25919e0ff848bcf4507d34f14f1
+      internalID: -73189582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Sci-Fi Victory UI Asset Sheet_6
+      rect:
+        serializedVersion: 2
+        x: 979
+        y: 473
+        width: 178
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3ed07be451ea202438d2a5b7549bbdfd
+      internalID: -624617328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Sci-Fi Victory UI Asset Sheet_7
+      rect:
+        serializedVersion: 2
+        x: 994
+        y: 334
+        width: 167
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 69af49faa17b52345867080a8a847343
+      internalID: 169089621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Sci-Fi Victory UI Asset Sheet_8
+      rect:
+        serializedVersion: 2
+        x: 1001
+        y: 203
+        width: 133
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a508c5f2655c5a249bb336934cade388
+      internalID: -17782867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Sci-Fi Victory UI Asset Sheet_9
+      rect:
+        serializedVersion: 2
+        x: 1146
+        y: 233
+        width: 242
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a0b7893ed4e1cd249a9172491a5435bd
+      internalID: 1346529795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Sci-Fi Victory UI Asset Sheet_10
+      rect:
+        serializedVersion: 2
+        x: 1402
+        y: 195
+        width: 113
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b7a747c3ccfd7aa4081d2f3b8990af91
+      internalID: -319698701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Sci-Fi Victory UI Asset Sheet_11
+      rect:
+        serializedVersion: 2
+        x: 1082
+        y: 15
+        width: 364
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d42dfa9fe18e98942a36f883c692d18c
+      internalID: -585245447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Sci-Fi Victory UI Asset Sheet_12
+      rect:
+        serializedVersion: 2
+        x: 1455
+        y: 47
+        width: 65
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9bd416d9cf173774c8697775a4aa9bf2
+      internalID: 124801407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Sci-Fi Victory UI Asset Sheet_13
+      rect:
+        serializedVersion: 2
+        x: 997
+        y: 48
+        width: 92
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 41bd69443f1049e429454ad9150de6ab
+      internalID: -1701491948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Sci-Fi Victory UI Asset Sheet_14
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 262
+        width: 335
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 29adb4b63b4fc0b4899af4b9b6ccbadf
+      internalID: 283680146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Sci-Fi Victory UI Asset Sheet_15
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 254
+        width: 322
+        height: 131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8624b3cc01254174584dfddf3211254e
+      internalID: -1366512518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Sci-Fi Victory UI Asset Sheet_16
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 260
+        width: 312
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7c25cb232310721469866400135278ba
+      internalID: 495643926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Sci-Fi Victory UI Asset Sheet_17
+      rect:
+        serializedVersion: 2
+        x: 674
+        y: 75
+        width: 311
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c4ee6fa2bedfed649a27c7aebd26c8b9
+      internalID: -1647253087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Sci-Fi Victory UI Asset Sheet_18
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 74
+        width: 327
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 798aedb2f747f7742b6bc32ddcf692ec
+      internalID: -1604991821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Sci-Fi Victory UI Asset Sheet_19
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 77
+        width: 322
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5c920787360aa3548958d4571416d3f3
+      internalID: 1509306939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 8b5bdd15ee6a12d4ba5806bfb1774ac1
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Space Sci-Fi Victory UI Asset Sheet_0: -890419041
+      Space Sci-Fi Victory UI Asset Sheet_1: 1701822997
+      Space Sci-Fi Victory UI Asset Sheet_10: -319698701
+      Space Sci-Fi Victory UI Asset Sheet_11: -585245447
+      Space Sci-Fi Victory UI Asset Sheet_12: 124801407
+      Space Sci-Fi Victory UI Asset Sheet_13: -1701491948
+      Space Sci-Fi Victory UI Asset Sheet_14: 283680146
+      Space Sci-Fi Victory UI Asset Sheet_15: -1366512518
+      Space Sci-Fi Victory UI Asset Sheet_16: 495643926
+      Space Sci-Fi Victory UI Asset Sheet_17: -1647253087
+      Space Sci-Fi Victory UI Asset Sheet_18: -1604991821
+      Space Sci-Fi Victory UI Asset Sheet_19: 1509306939
+      Space Sci-Fi Victory UI Asset Sheet_2: 1444656898
+      Space Sci-Fi Victory UI Asset Sheet_3: 865451377
+      Space Sci-Fi Victory UI Asset Sheet_4: -625741618
+      Space Sci-Fi Victory UI Asset Sheet_5: -73189582
+      Space Sci-Fi Victory UI Asset Sheet_6: -624617328
+      Space Sci-Fi Victory UI Asset Sheet_7: 169089621
+      Space Sci-Fi Victory UI Asset Sheet_8: -17782867
+      Space Sci-Fi Victory UI Asset Sheet_9: 1346529795
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

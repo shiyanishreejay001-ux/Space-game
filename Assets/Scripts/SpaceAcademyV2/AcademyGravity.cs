@@ -52,6 +52,10 @@ namespace SpaceAcademyV2
         bool wired, lifting, jumping;
         Vector2 platformBase, crateBase, astronautBase, springBase;
         float springBaseH;
+        Vector2 platformBase0, crateBase0, columnBase;
+        RectTransform liftColumn;
+        // Top edge of the ground artwork (stage y) per planet, so the lift platform and crate sit on the surface.
+        public float[] groundTopY = { 252f, 239.2f, 231.3f, 233.9f, 218f, 197.3f };
         float needleAngle, needleVel;
         bool falling;
         Coroutine fallCo;
@@ -70,6 +74,8 @@ namespace SpaceAcademyV2
             if (wired) return;
             wired = true;
             platformBase = platform.anchoredPosition; crateBase = crate.anchoredPosition;
+            platformBase0 = platformBase; crateBase0 = crateBase;
+            liftColumn = platform.parent.Find("LiftColumn") as RectTransform; if (liftColumn != null) columnBase = liftColumn.anchoredPosition;
             astronautBase = astronaut.anchoredPosition; if (astronautImage == null) astronautImage = astronaut.GetComponent<Image>(); springBase = spring.anchoredPosition; springBaseH = spring.sizeDelta.y;
             for (int i = 0; i < planetButtons.Length; i++)
             {
@@ -97,6 +103,7 @@ namespace SpaceAcademyV2
         {
             if (lifting || jumping) return;
             planet = p;
+            ApplyGround();
             for (int i = 0; i < planetImages.Length; i++) planetImages[i].sprite = i == p ? planetActive[i] : planetInactive[i];
             skyImage.color = skies[p];
             surfaceImage.sprite = surfaceSprites[p];
@@ -119,6 +126,16 @@ namespace SpaceAcademyV2
                 else if (p == 4) mentor.Say("Venus: g = 8.87 m/s², close to Earth's. But the air is crushing hot, so no picnic!");
                 else mentor.Say("The Sun's surface: g = 274 m/s², about 28 times Earth's. Weight is huge, but no astronaut could ever stand there!");
             }
+        }
+
+        void ApplyGround()
+        {
+            float off = (groundTopY != null && planet < groundTopY.Length) ? groundTopY[planet] - groundTopY[0] : 0f;
+            platformBase = platformBase0 + new Vector2(0f, off);
+            crateBase = crateBase0 + new Vector2(0f, off);
+            platform.anchoredPosition = platformBase;
+            crate.anchoredPosition = crateBase;
+            if (liftColumn != null) liftColumn.anchoredPosition = columnBase + new Vector2(0f, off);
         }
 
         void Refresh()
@@ -166,7 +183,7 @@ namespace SpaceAcademyV2
             var rt = astronautImage.rectTransform;
             rt.sizeDelta = new Vector2(s.rect.width, s.rect.height) * astronautScale;
             float pad = astronautFootPad != null && i < astronautFootPad.Length ? astronautFootPad[i] : 0f;
-            rt.pivot = new Vector2(0.5f, -pad / s.rect.height);
+            rt.pivot = new Vector2(0.5f, pad / s.rect.height);
         }
 
         // Gravity pulls the astronaut down to the ground; fall time depends on the selected planet's g.

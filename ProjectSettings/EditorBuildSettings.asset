@@ -7,9 +7,12 @@ EditorBuildSettings:
   m_Scenes:
   - enabled: 1
     path: Assets/Scenes/main menu.unity
-    guid: cf2f841fde04ce841b7cf2b91e0fe818
+    guid: ef5c524df564b0740a83292774ca7754
   - enabled: 1
     path: Assets/Scenes/MissionSelect.unity
+    guid: 06bb2b369f620e243bf8b21a5d130f6f
+  - enabled: 0
+    path: Assets/Scenes/MissionSelect_Backup.unity
     guid: 42fda2103e224e54580ad747a5363054
   - enabled: 1
     path: Assets/Scenes/RocketLauncher.unity
@@ -23,6 +26,9 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/SpaceAcademy_V2.unity
     guid: 1aa16ded533e21d48bb1d4d07537d068
+  - enabled: 1
+    path: Assets/Scenes/SolarExplorer.unity
+    guid: 24eabdde82a98c348ab1c5b8a49df376
   m_configObjects:
     com.unity.dt.app-ui: {fileID: 11400000, guid: 1b1c20d82303e4b5781c3ef50ac1449f, type: 2}
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}

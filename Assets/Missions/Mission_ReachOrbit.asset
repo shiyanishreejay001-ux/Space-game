@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ae450d6f9b9cf4441be6d9cb272cfa38, type: 3}
+  m_Name: Mission_ReachOrbit
+  m_EditorClassIdentifier: Assembly-CSharp::OrbitMissionData
+  title: Reach Orbit
+  description: Launch the rocket and settle into a stable orbit.
+  icon: {fileID: 0}
+  type: 0
+  targetAltitude: 100
+  tolerance: 10
+  targetCount: 0
+  targetBodyName: 
+  timeLimit: 0
+  minPeriapsisAltitude: 1
+  holdSeconds: 3
+  scanSeconds: 1
+  fuelLimit: 0
+  creditReward: 100
+  xpReward: 50
+  difficulty: 1

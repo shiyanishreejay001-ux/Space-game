@@ -17,6 +17,9 @@ using UnityEngine;
 // "Fuel empty" message. If no RocketFuelSystem is present on the ship
 // (e.g. an older test scene), thrust behaves exactly as before this
 // change - fuel is purely additive, never required.
+//
+// Upgrades addition: thrust is multiplied by ShipUpgrades.LaunchThrustMultiplier,
+// which is exactly 1 when no ShipUpgrades exists (behavior unchanged).
 [System.Serializable]
 public class LaunchBlock : IShipBlock
 {
@@ -37,7 +40,7 @@ public class LaunchBlock : IShipBlock
         float elapsed = 0f;
         while (elapsed < duration)
         {
-            rb.AddForce(Vector3.up * thrustForce);
+            rb.AddForce(Vector3.up * thrustForce * ShipUpgrades.LaunchThrustMultiplier);
             elapsed += Time.fixedDeltaTime;
             yield return new WaitForFixedUpdate();
         }

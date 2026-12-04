@@ -45,6 +45,12 @@ public class RocketFuelSystem : MonoBehaviour
 
     private bool loggedEmpty;
 
+    // Upgrades addition (see ShipUpgrades): remembers the Inspector values so a
+    // fuel-capacity bonus can be applied repeatedly without stacking.
+    private bool baseCaptured;
+    private float baseMaxFuel;
+    private float baseStartingFuel;
+
     private void Awake()
     {
         currentFuel = Mathf.Clamp(startingFuel, 0f, maxFuel);
@@ -55,6 +61,27 @@ public class RocketFuelSystem : MonoBehaviour
         // Fire once on startup so UI that subscribed in its own Start()/
         // OnEnable() gets the real initial value immediately rather than
         // showing a blank/default field until the first later change.
+        OnFuelChanged?.Invoke(currentFuel, maxFuel);
+    }
+
+    // Upgrades addition: sets the total fuel-capacity bonus (idempotent - the
+    // bonus is added to the original Inspector capacity, never stacked on a
+    // previous call). Raises max and starting fuel; any newly added capacity is
+    // also added to the current tank so a purchase is felt immediately.
+    public void SetCapacityBonus(float bonus)
+    {
+        if (!baseCaptured)
+        {
+            baseMaxFuel = maxFuel;
+            baseStartingFuel = startingFuel;
+            baseCaptured = true;
+        }
+
+        float newMax = baseMaxFuel + Mathf.Max(0f, bonus);
+        float added = Mathf.Max(0f, newMax - maxFuel);
+        maxFuel = newMax;
+        startingFuel = baseStartingFuel + Mathf.Max(0f, bonus);
+        currentFuel = Mathf.Clamp(currentFuel + added, 0f, maxFuel);
         OnFuelChanged?.Invoke(currentFuel, maxFuel);
     }
 

@@ -285,10 +285,11 @@ namespace SpaceAcademyV2
                 string body = (groundScene ? "Distance " : "Altitude ") + alt.ToString("0") + " m   ·   Speed " + vel.ToString("0.0") + " m/s\n" + FormatAnswer(d, ans);
                 bool last = level >= Data.Count - 1;
                 bool all = Progress.AllDone;
+                manager.graduateNext = all && !Progress.Graduated;
                 manager.ShowResult(true, stars, xp, "MISSION COMPLETE!", body,
-                    () => { if (all && last) manager.ShowCertificate(); else LoadLevel(Mathf.Min(level + 1, Data.Count - 1), false); },
+                    () => { if (all && !Progress.Graduated) manager.ShowCertificate(true); else LoadLevel(Mathf.Min(level + 1, Data.Count - 1), false); },
                     () => LoadLevel(level, false), true, review);
-                if (all && last) mentor.Cheer("Mission complete! Press NEXT to get your certificate.");
+                if (all && !Progress.Graduated) mentor.Cheer("That is every mission, Commander! Press NEXT to graduate.");
                 busy = false;
                 reset.interactable = true;
             };

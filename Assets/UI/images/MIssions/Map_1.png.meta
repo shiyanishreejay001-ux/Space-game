@@ -1,0 +1,555 @@
+fileFormatVersion: 2
+guid: d842ac66e70932b42b981fe961b685c5
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Neon Planet States Sprite Sheet_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 694
+        width: 256
+        height: 271
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7d26cf28f787c5448a24464bd2166e3f
+      internalID: -1761854575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Planet States Sprite Sheet_1
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 695
+        width: 234
+        height: 271
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 791836b84122418438b670696a1e427b
+      internalID: 63057622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Planet States Sprite Sheet_2
+      rect:
+        serializedVersion: 2
+        x: 491
+        y: 694
+        width: 258
+        height: 272
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9a5ee46e3a4bbb8408daed964e595ea0
+      internalID: 1562715970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Planet States Sprite Sheet_3
+      rect:
+        serializedVersion: 2
+        x: 774
+        y: 701
+        width: 253
+        height: 264
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0b7b9747e271fea448ebc1fc61b19dec
+      internalID: 806008268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Planet States Sprite Sheet_4
+      rect:
+        serializedVersion: 2
+        x: 1027
+        y: 689
+        width: 235
+        height: 276
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6355c68eb88aa1449a2d06cb79ec0c75
+      internalID: -441206481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Planet States Sprite Sheet_5
+      rect:
+        serializedVersion: 2
+        x: 1261
+        y: 701
+        width: 264
+        height: 265
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8a76615104142654e8e3bf466841e406
+      internalID: 106934248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Planet States Sprite Sheet_6
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 388
+        width: 251
+        height: 255
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 859b6069f7ddfc14e9595532a3246c8a
+      internalID: 1383713851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Planet States Sprite Sheet_7
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 376
+        width: 233
+        height: 268
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: db6e94636c95ccb439684bb6b4137ad6
+      internalID: 1925393675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Planet States Sprite Sheet_8
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 380
+        width: 256
+        height: 265
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 78bffaeaffa4fc646bb4b36bb8c16636
+      internalID: -1941446159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Planet States Sprite Sheet_9
+      rect:
+        serializedVersion: 2
+        x: 748
+        y: 385
+        width: 284
+        height: 262
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline:
+      - - {x: 95, y: -41}
+        - {x: 142, y: 38}
+        - {x: 142, y: 131}
+        - {x: -142, y: 131}
+        - {x: -142, y: -131}
+        - {x: 79, y: -124}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b852b02cae536d842bfac34586d5cc98
+      internalID: -808508897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Planet States Sprite Sheet_10
+      rect:
+        serializedVersion: 2
+        x: 986
+        y: 385
+        width: 297
+        height: 262
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline:
+      - - {x: 95.5, y: -58}
+        - {x: 113.5, y: 0}
+        - {x: 148.5, y: 48}
+        - {x: 148.5, y: 131}
+        - {x: -68.5, y: 119}
+        - {x: -99.5, y: 60}
+        - {x: -148.5, y: 0}
+        - {x: -148.5, y: -131}
+        - {x: 148.5, y: -131}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 54f18e87bf80c554b82a763649a05fbd
+      internalID: -875522575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Planet States Sprite Sheet_11
+      rect:
+        serializedVersion: 2
+        x: 1228
+        y: 388
+        width: 308
+        height: 262
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline:
+      - - {x: 142, y: 131}
+        - {x: -70, y: 118}
+        - {x: -98, y: 77}
+        - {x: -104, y: 39}
+        - {x: -126, y: 14}
+        - {x: -142, y: -17}
+        - {x: -149, y: -54}
+        - {x: -142, y: -131}
+        - {x: 142, y: -131}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 040881ab71ceeca4d9da8c5f8601002e
+      internalID: 455006870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Planet States Sprite Sheet_12
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 87
+        width: 252
+        height: 247
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eba4a3508ff48a646a834624625bd12c
+      internalID: -958263866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Planet States Sprite Sheet_13
+      rect:
+        serializedVersion: 2
+        x: 253
+        y: 83
+        width: 242
+        height: 252
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 13a66247d4447f543883e987d68dad9c
+      internalID: 1182479162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Planet States Sprite Sheet_14
+      rect:
+        serializedVersion: 2
+        x: 493
+        y: 86
+        width: 255
+        height: 251
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f6c570a50a4558c4fb2011571c0addc5
+      internalID: -381342599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Planet States Sprite Sheet_15
+      rect:
+        serializedVersion: 2
+        x: 756
+        y: 76
+        width: 256
+        height: 261
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d25040502757f3c488ea0d3df614e057
+      internalID: -2025793564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Planet States Sprite Sheet_16
+      rect:
+        serializedVersion: 2
+        x: 1013
+        y: 79
+        width: 243
+        height: 258
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2f201c9d71fd92d4ca8966b684dae1d3
+      internalID: -1440432039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Planet States Sprite Sheet_17
+      rect:
+        serializedVersion: 2
+        x: 1255
+        y: 71
+        width: 265
+        height: 268
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a6ce01e09b54c6d42bd943536e489758
+      internalID: -123593169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 9ca11c21f6e39c1469eebb48480fc94a
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Neon Planet States Sprite Sheet_0: -1761854575
+      Neon Planet States Sprite Sheet_1: 63057622
+      Neon Planet States Sprite Sheet_10: -875522575
+      Neon Planet States Sprite Sheet_11: 455006870
+      Neon Planet States Sprite Sheet_12: -958263866
+      Neon Planet States Sprite Sheet_13: 1182479162
+      Neon Planet States Sprite Sheet_14: -381342599
+      Neon Planet States Sprite Sheet_15: -2025793564
+      Neon Planet States Sprite Sheet_16: -1440432039
+      Neon Planet States Sprite Sheet_17: -123593169
+      Neon Planet States Sprite Sheet_2: 1562715970
+      Neon Planet States Sprite Sheet_3: 806008268
+      Neon Planet States Sprite Sheet_4: -441206481
+      Neon Planet States Sprite Sheet_5: 106934248
+      Neon Planet States Sprite Sheet_6: 1383713851
+      Neon Planet States Sprite Sheet_7: 1925393675
+      Neon Planet States Sprite Sheet_8: -1941446159
+      Neon Planet States Sprite Sheet_9: -808508897
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

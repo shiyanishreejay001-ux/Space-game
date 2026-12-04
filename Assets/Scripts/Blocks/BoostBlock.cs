@@ -24,6 +24,9 @@ using UnityEngine;
 // simply stops early for the rest of this block's duration instead of
 // throwing. If no RocketFuelSystem is present on the ship, thrust behaves
 // exactly as before this change - fuel is purely additive, never required.
+//
+// Upgrades addition: thrust is multiplied by ShipUpgrades.BoostThrustMultiplier,
+// which is exactly 1 when no ShipUpgrades exists (behavior unchanged).
 [System.Serializable]
 public class BoostBlock : IShipBlock
 {
@@ -48,7 +51,7 @@ public class BoostBlock : IShipBlock
                 yield break;
             }
 
-            rb.AddForce(rb.transform.up * thrustForce);
+            rb.AddForce(rb.transform.up * thrustForce * ShipUpgrades.BoostThrustMultiplier);
             elapsed += Time.fixedDeltaTime;
             yield return new WaitForFixedUpdate();
         }
